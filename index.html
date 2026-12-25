@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="es-MX">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="description" content="Libro I · Edición emocional"><title>Kik y los pequeños milagros</title>
+<style>
+:root{--paper:#fcfcfa;--ink:#252821;--muted:#656d61;--edge:#dfe3dc;--accent:#455e48;--panel:#f3f5f0;--text-size:18px;--reading-width:680px}
+*{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;background:var(--paper);color:var(--ink);font:var(--text-size)/1.78 Georgia,'Times New Roman',serif}
+body.dark{--paper:#191d1a;--ink:#e2e7dc;--muted:#abaea6;--edge:#414a42;--accent:#b6d5b7;--panel:#232a24}
+body.sepia{--paper:#f6efe0;--ink:#393024;--muted:#766754;--edge:#dfd0b5;--accent:#745e36;--panel:#eee3d0}
+button,a,select{font:inherit}button,select{cursor:pointer;color:inherit;background:var(--paper);border:1px solid var(--edge);border-radius:7px;padding:.45rem .65rem;font:14px system-ui,sans-serif}button:hover,select:hover{background:var(--panel)}a{color:var(--accent)}a:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+header{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--edge);font-family:system-ui,sans-serif}
+.toolbar{max-width:1120px;margin:auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;min-height:66px}
+.brand{font-weight:600;color:var(--ink);font-size:15px;text-decoration:none}.controls{display:flex;flex-wrap:wrap;align-items:center;gap:6px}.progress{height:3px;background:var(--edge)}#progress-bar{height:100%;background:var(--accent);width:0}
+.workspace{max-width:1120px;margin:auto;display:grid;grid-template-columns:250px minmax(0,1fr);gap:48px;padding:44px 20px}
+nav{font:14px/1.5 system-ui,sans-serif;position:sticky;top:100px;align-self:start;max-height:calc(100vh - 115px);overflow:auto}nav h2{font-size:12px;text-transform:uppercase;letter-spacing:.13em;color:var(--muted);margin:0 0 14px}ol{padding:0;list-style:none;display:grid;gap:3px;margin:0}nav a{display:block;text-decoration:none;color:var(--muted);padding:9px 10px;border-radius:7px;border-left:2px solid transparent}nav a.active{background:var(--panel);color:var(--accent);border-color:var(--accent);font-weight:600}nav a:hover{background:var(--panel);color:var(--ink)}main{min-width:0;max-width:var(--reading-width);margin:auto;width:100%}
+.book-title{font-size:clamp(28px,5vw,45px);line-height:1.16;margin:0 0 12px;letter-spacing:-.025em;font-weight:normal}.edition{font:13px system-ui,sans-serif;color:var(--muted);letter-spacing:.08em;margin:0 0 36px}.titlepage{border-bottom:1px solid var(--edge);margin-bottom:36px;padding-bottom:24px}
+article{scroll-margin-top:100px}article h1{font-size:clamp(25px,4vw,34px);line-height:1.22;font-weight:normal;margin:0 0 28px;letter-spacing:-.025em}article h2{font-size:1.3em;line-height:1.3;margin:1.5em 0 .7em}p{margin:0 0 .86em}hr{border:0;text-align:center;margin:1.5em 0}hr:after{content:'⁂';color:var(--muted)}.chapter-end{text-align:center;margin:32px 0 48px;color:var(--muted)}.bottom{display:flex;align-items:center;justify-content:space-between;gap:8px;font:14px system-ui,sans-serif;border-top:1px solid var(--edge);padding-top:20px;margin-top:16px}#position{font:12px system-ui,sans-serif;color:var(--muted)}.js .chapter-end{margin-bottom:25px}.js article{display:none}.js article.current{display:block}.js .titlepage{display:none}.js .titlepage.first{display:block}
+#toggle-index{display:none}
+@media(max-width:780px){.toolbar{padding:10px 14px;min-height:0}.brand{width:100%;font-size:14px}.workspace{display:block;padding:26px 20px 48px}nav{position:static;max-height:none;margin-bottom:30px}.js nav{display:none}.js nav.open{display:block}.js #toggle-index{display:inline-block}article{scroll-margin-top:132px}article h1{margin-bottom:24px}.controls{gap:4px}}
+@media print{header,nav,.bottom{display:none!important}.workspace{display:block;padding:0}main{max-width:100%}.js article{display:block;break-before:page}.js .titlepage{display:block}}
+</style></head>
+<body>
+<header><div class="toolbar"><a class="brand" href="#cap-1">Kik y los pequeños milagros</a><div class="controls"><button id="toggle-index" type="button" aria-controls="index" aria-expanded="false">Índice</button><button id="decrease" aria-label="Reducir tamaño de texto">A−</button><button id="increase" aria-label="Aumentar tamaño de texto">A+</button><select id="theme" aria-label="Tema de lectura"><option value="light">Claro</option><option value="sepia">Sepia</option><option value="dark">Oscuro</option></select></div></div><div class="progress"><div id="progress-bar"></div></div></header>
+<div class="workspace"><nav id="index" aria-label="Capítulos"><h2>Capítulos</h2><ol><li><a href="#cap-1" data-chapter="1">1. El pan de las siete y ocho</a></li><li><a href="#cap-2" data-chapter="2">2. Manual para cobrarle a un eco</a></li><li><a href="#cap-3" data-chapter="3">3. El cuaderno de los mandados</a></li><li><a href="#cap-4" data-chapter="4">4. Debajo de la mesa</a></li><li><a href="#cap-5" data-chapter="5">5. Donde termina el patio</a></li><li><a href="#cap-6" data-chapter="6">6. Dos sellos y medio</a></li><li><a href="#cap-7" data-chapter="7">7. La lluvia hacia arriba</a></li><li><a href="#cap-8" data-chapter="8">8. Una casa que se sabe de memoria</a></li><li><a href="#cap-9" data-chapter="9">9. Una palanca para dos</a></li><li><a href="#cap-10" data-chapter="10">10. Con derecho a volver</a></li><li><a href="#cap-11" data-chapter="11">11. El noveno golpe</a></li><li><a href="#cap-12" data-chapter="12">12. Sillas en la penumbra</a></li><li><a href="#cap-13" data-chapter="13">13. Pan para cuatro</a></li></ol></nav><main><div class="titlepage first"><h1 class="book-title">Kik y los pequeños milagros</h1><p class="edition">Libro I · Edición emocional</p></div><article id="cap-1" data-chapter="1" aria-label="1. El pan de las siete y ocho"><section id="id_1-el-pan-de-las-siete-y-ocho" class="level1">
+<h1>1. El pan de las siete y ocho</h1>
+<p>El sábado Kik despertó porque su padre se estaba peleando con una sábana.</p>
+<p>—Suelta de tu lado —dijo su padre.</p>
+<p>—Ése es tu lado.</p>
+<p>Su padre miró el bulto en la cama. Llevaba un rato tirando de una esquina en la que estaba sentado.</p>
+<p>Kik sacó los pies. Le dio el sol entre los dedos. En el patio, Teresa había puesto a remojar dos macetas y una bota, cada cosa en su cubeta. Había dicho que, si de la bota salía otra bota, por fin iba a tener el par.</p>
+<p>—¿Qué hacemos hoy? —preguntó su padre.</p>
+<p>—¿Podemos desayunar primero y ver después?</p>
+<p>—Hay gente que organiza su vida al revés.</p>
+<p>—¿Desayuna al final?</p>
+<p>Abel lo pensó mientras levantaba la sábana.</p>
+<p>—Así estamos tú y yo. Hazme sitio.</p>
+<p>En la cocina había cuatro panes y tres personas. Alguien había hecho la cuenta antes que Kik. De los cuatro panes, el último tenía un agujero por donde le habían sacado toda la miga.</p>
+<p>—Fue una rata con cuchara —dijo Teresa.</p>
+<p>Kik examinó el agujero. Su madre tenía un poco de harina en la punta de la nariz. Le puso enfrente el pan agujereado y ella, con la dignidad que le quedaba, lo mojó en chocolate.</p>
+<p>Abel se levantó a buscar la mermelada y al volver se encontró el cajón de las cucharas abierto contra su barriga. Era el cajón que no había querido cerrar bien cuando lo guardó la noche anterior. Metió un poco la panza para dejarlo pasar, como si el cajón tuviera algún sitio adonde ir.</p>
+<p>—Hoy sí lo arreglo —dijo.</p>
+<p>Teresa sacó una cuchara de adentro y se la tendió por el mango.</p>
+<p>—Yo también quiero conocer a ese señor que va a venir hoy.</p>
+<p>Hacía calor para tener prendida la estufa, pero el chocolate se les había enfriado a los tres esperando a que Abel saliera de la cama. Teresa volvió a poner la ollita. En el respaldo de su silla tenía el pantalón que le habían dejado para componerle el cierre. No era de Abel. El señor que se lo había traído se había quitado el cinturón en el patio para mostrarle por dónde jalaba y había olvidado llevárselo. Ahora llamaba todas las noches para preguntar si ya estaba el pantalón, con la esperanza de que Teresa se acordara del cinturón por su cuenta. Teresa se acordaba perfectamente. Quería saber a partir de qué día iba a pedírselo.</p>
+<p>Kik se puso el cinturón sobre los hombros y con el dedo bajó la hebilla hasta que le quedó entre los ojos.</p>
+<p>—Le puedes hacer un hoyo aquí —dijo, enseñando el extremo.</p>
+<p>—Si el señor algún día tiene tu cintura, le hago dos.</p>
+<p>Teresa alzó la olla antes de que se le subiera el chocolate. El vapor le empañó un poco la vista y tardó en encontrar el trapo. Abel lo tenía debajo del plato. Levantó el plato sin que ella se lo pidiera y se quedó con él en el aire hasta que Teresa volvió a sentarse. Kik conocía esa manera que tenían de alcanzar cosas sin mirarse. Si él le quería pasar la sal a uno, era mejor dársela al otro.</p>
+<p>Abel partió su pan para mojarlo. Se le cayó una mitad y trató de pescarla con la cuchara.</p>
+<p>—Te traigo uno —dijo Kik.</p>
+<p>—Si ya tengo éste.</p>
+<p>La parte mojada se deshizo justo cuando la cuchara iba a llegarle a la boca. Abel se tragó lo que pudo. Una gota le quedó encima del labio. Teresa se la señaló y él se limpió el lado equivocado. Ella se estiró por encima de la mesa para limpiarlo con un pico del mantel.</p>
+<p>—Deja un poco ahí —dijo Abel—. Pa' la comida.</p>
+<p>Kik se asomó a la ollita. Desde el borde le vio al chocolate una piel que se arrugaba con el aire de la puerta. Era tan fina que podía hundir una miga y ver cerrarse los bordes encima. Se puso a hacerlo hasta que su madre tapó la olla.</p>
+<p>—Te toca llevar esa bolsa a Olga. Es la orilla que quería para el mantel.</p>
+<p>Le mostró una bolsa casi transparente con un borde de tela enrollado adentro. Kik hizo un hueco en el cajón de las cucharas para que no lo olvidara. Quedó un pedazo afuera. Con eso, pensó, su padre tendría dos razones para cerrar el cajón cuando fuera a trabajar. No dijo la segunda.</p>
+<p>Teresa se levantó para abrir la ventana. Un ruido de ruedas atravesó el patio. A cierta hora empezaban a pasar las bicicletas de los que cruzaban por arriba para ir a trabajar. Algunas se oían arrastrando el guardafango y algunas tenían el mismo ruido de una hoja de palmera. Kik reconoció la de Nela por una campanita que sonaba cuando se topaba con un bache. Había decidido avisarle al llegar a su casa para que arreglara eso también. La campanita sonó dos veces y después paró en seco.</p>
+<p>No era Nela. Era su hermano, que llevaba la rueda delantera bajo el brazo y sostenía el resto de la bicicleta por el cuadro. Había chocado el pedal contra el poste de la luz. Miró a un lado y otro de la calle, como si el poste pudiera ir a contarle.</p>
+<p>—La voy a llevar a donde mi tía —le dijo a Kik desde la acera—. Si pregunta Nela, dile que es para que no le dé el sol.</p>
+<p>—¿A cuál de las dos partes?</p>
+<p>El hermano de Nela miró la rueda en el aire. Había pasado la noche abajo, junto a una manguera, con una bolsa encima del asiento para que no lo mojara el rocío. El asiento se había librado. La funda de la bolsa estaba hecha jirones de tanto meterla y sacarla.</p>
+<p>—A las dos, si se puede —dijo.</p>
+<p>Kik recogió la bolsa de Olga y su bollo. El hermano ya se iba. Al echarse la bicicleta al hombro, el pedal levantó una orilla de su camisa. Tenía harina en la espalda, aunque todavía faltaba para que saliera el primer pan.</p>
+<p>Él se llevó su bollo al umbral. Afuera, el señor Isauro barría hacia la calle y la calle le barría de vuelta. Tenía setenta y tantos años, de los cuales empleaba por lo menos seis cada mañana en quejarse de la escoba. Del cinturón le colgaba una llave larga de hierro. Kik la veía desde que tenía memoria.</p>
+<p>—A ti te voy a regalar un ventilador —le dijo al polvo.</p>
+<p>El polvo se metió a su casa.</p>
+<p>—Ya vas tarde —dijo Isauro al ver a Kik.</p>
+<p>—¿Para qué?</p>
+<p>—Eso sabrás tú. Yo a tu edad siempre iba tarde para algo.</p>
+<p>El reloj de la panadería se acababa de poner en las siete y ocho. Kik se metió el último bocado en la boca. La sombra de su bollo seguía en el suelo.</p>
+<p>Tenía el borde redondo y un pequeño mordisco en un costado. Kik levantó las manos. Entre el pulgar y el índice le quedaba una miga. La tiró junto a la sombra. La miga hizo su propia sombra, diminuta, y una hormiga se la llevó. La otra seguía allí.</p>
+<p>—Don Isauro.</p>
+<p>El viejo había dejado la escoba contra la pared. Con el pie, arrastró una cubeta y la puso encima del bollo oscuro.</p>
+<p>—A veces sale humedad por esa junta.</p>
+<p>—¿Se la puede comer una hormiga?</p>
+<p>Isauro miró a Kik. En la oreja izquierda tenía una rayita blanca que se le ponía roja cuando hacía calor.</p>
+<p>—Ve a buscar a tus amigos —dijo—. Están poniendo cosas en el lavadero.</p>
+<p>Kik habría podido levantar la cubeta desde donde estaba. También habría podido averiguar exactamente cuánto tardaba Isauro en olvidar que la había puesto allí. Se agachó, miró por la rendija y vio que el fondo de la cubeta estaba seco. Sacó un pedacito de gis del bolsillo y le hizo una marca en el asa.</p>
+<p>—¿Qué haces?</p>
+<p>—Si es suya, ya sabe cuál es.</p>
+<p>Isauro sostuvo la cubeta por el asa. Al cabo de un momento volvió a dejarla donde estaba.</p>
+<section id="la-junta-de-los-que-no-hacen-nada-útil" class="level2">
+<h2>La junta de los que no hacen nada útil</h2>
+<p>A Kik le bastó ver la mesa para saber que Beto había tenido una idea peligrosa. No porque fuera una idea mala. Beto rara vez tenía ideas malas: tenía ideas que requerían que otra persona cargara la mesa.</p>
+<p>—Se inaugura hoy la Asociación de Asuntos que Nadie Nos Encargó —anunció Beto, golpeando la campanita.</p>
+<p>—¿Y si nadie nos encargó nada, para qué cobramos? —preguntó Kik.</p>
+<p>—Para que se note que somos profesionales.</p>
+<p>Puso el tazón en medio. Había tres frijoles. Dos servían para dar cambio. El tercero, según explicó, era toda la empresa.</p>
+<p>Nela apareció con una rueda de bicicleta bajo el brazo. Había pasado la mañana intentando arreglar la bici de su hermano y estaba convencida de que la rueda era inocente.</p>
+<p>—¿Qué hace esa mesa otra vez aquí?</p>
+<p>—Genera confianza —dijo Beto.</p>
+<p>—Genera trabajo. Cuando acabes la cargas tú.</p>
+<p>—Me ayudan. Aportación en especie.</p>
+<p>—Sácala tú al rato, en especie.</p>
+<p>Mara llevaba una libreta nueva, tan nueva que había abierto la primera página con cuidado de no doblar el lomo. No quiso sentarse de inmediato. Observó el cartel, la mesa, la rueda y la campanita.</p>
+<p>—Si nadie nos encargó nada, ¿cómo sabemos que terminamos?</p>
+<p>Beto se quedó inmóvil. Era una pregunta tan grave que ni siquiera trató de cobrarla.</p>
+<p>—Hacemos una lista —propuso Kik.</p>
+<p>—Eso ya lo iba a decir yo.</p>
+<p>—Puedes apuntarlo en el acta —dijo Mara—. «Beto estuvo a punto de decirlo».</p>
+<p>Nela soltó una carcajada. Beto abrió el cuaderno con expresión de haber sido traicionado por el mismísimo concepto de escritura. Escribió el nombre de la Asociación tan despacio que Mara se acercó a ver si necesitaba que se lo repitiera. Él tapó la hoja con el brazo.</p>
+<p>—La mesa la encontré yo. La campana también. Si todos van a decir qué hacemos, al menos me toca escoger qué hacemos primero.</p>
+<p>—Escoge —dijo Kik.</p>
+<p>Beto señaló la rueda. Nela ya se había agachado a buscar un tornillo que se le rodaba y le dio la espalda para sacarlo de debajo de la pila. Kik fue a alumbrarle con la tapa brillante de un bote. Beto se quedó con el dedo apuntado al sitio donde ella había estado.</p>
+<p>—Dije primero —dijo.</p>
+<p>Mara se sentó junto a él y le hizo espacio en la mesa. Beto creyó que le iba a pedir que moviera el tazón. Abrió un poco el brazo para que le cupiera el cuaderno. Ella tenía las dos manos vacías.</p>
+<p>—¿Cómo ibas a hacer la lista?</p>
+<p>—Por asuntos. Con el nombre de quien lo trajo. Si se nos cae algo, sabemos a quién preguntarle.</p>
+<p>Mara arrimó su libreta. Dejó un renglón abajo del de Beto para que pudiera verle el espacio justo. Le pidió que le enseñara cómo pensaba repartir los asuntos. Él empezó por preguntarle qué traía ella.</p>
+<p>Empezaron con problemas verdaderos: un gato que se acostaba sobre las macetas de Teresa, una portería sin red en la escuela y la rueda del hermano de Nela. Después vinieron los problemas importantes para ellos: quién hacía trampa en las escondidas, por qué a Kik siempre le daban el último turno al repartir tarjetas y si un frijol podía considerarse moneda cuando nadie tenía intención de aceptarlo.</p>
+<p>—Un frijol es una promesa —declaró Beto.</p>
+<p>—Una promesa de sopa —replicó Nela.</p>
+<p>Mara dibujó cuatro círculos, uno por cada niño, y trazó líneas entre ellos. Cuando Beto quiso que su círculo fuera más grande, ella lo hizo del mismo tamaño y le agregó una campanita.</p>
+<p>—Así te reconocemos.</p>
+<p>Kik miró el dibujo. Beto había movido la mano para tapar solamente su círculo. Kik puso un frijol en el centro y lo hizo dar una vuelta alrededor de los cuatro sin tocar ninguna línea. Le salió rápido. Desde la barda, un niño que esperaba helado dejó de llorar un instante para verlo.</p>
+<p>—Otro —pidió el niño.</p>
+<p>Beto recogió el frijol.</p>
+<p>—¿Y ésos son todos los cargos? —preguntó Kik.</p>
+<p>—A ti ni te hace falta uno —dijo Beto. Cerró el tazón con la palma.</p>
+<p>Kik se quedó con el dedo en el papel, esperando que le dijera qué se suponía que quería decir eso. Mara le quitó el dibujo de abajo de la mano. Todavía estaba aprendiendo a sacar una hoja sin torcer el lomo.</p>
+<p>Por un momento la calle siguió siendo una calle. El panadero discutía con un proveedor. Un perro olfateaba el desagüe. Al otro lado de la barda, un niño pequeño lloraba porque le habían prometido que habría helado y le habían dado una manzana.</p>
+<p>—Podemos arreglar eso —dijo Kik.</p>
+<p>—No —respondieron los otros tres.</p>
+<p>—Sólo iba a preguntarle si quería la manzana en rebanadas.</p>
+<p>Nela lo miró, pensando si aquello era una solución o una forma particularmente elaborada de meterse en problemas. Al final le tendió el desarmador.</p>
+<p>—Primero ayúdame con la rueda, milagroso.</p>
+<p>Kik sostuvo el eje mientras ella ajustaba una tuerca. Lo hizo con las dos manos, aunque con una habría bastado. Mara se sentó a tomar notas. Beto anotó «servicio prestado» y, después de una discusión de doce minutos, aceptó que la recompensa consistiera en que todos pudieran usar la bicicleta.</p>
+<p>Lo de la bicicleta habría durado menos si Nela no hubiera querido saber de dónde sacó Kik que habían golpeado el pedal. Ni siquiera él sabía si la rueda estaba desmontada desde antes. Contó lo que había visto. A cada detalle, Nela se iba pasando un dedo por las ranuras del eje, hasta que se lo dejó negro.</p>
+<p>—A mí me dijo que hoy iba a dejar el asiento listo —dijo.</p>
+<p>—Igual dijo que la iba a llevar a donde su tía.</p>
+<p>—A donde su tía hay una escalera. Va a arrastrar todo y luego me va a enseñar una bici distinta.</p>
+<p>Mara se apartó para dar sitio a dos señoras que venían a sentarse junto a las pilas. Las conocía del camión. Los días que la puerta se atoraba, una de ellas se bajaba por delante y la otra le pasaba el mandado por la ventana. Beto, que ya había cobrado por sostenerle el desarmador a Nela y tendría que devolver el frijol, les abrió paso con una ceremonia de portero. Una se sentó. La otra se puso a mirar la mesa.</p>
+<p>—Esa mesa se parece a la de mi hermana.</p>
+<p>Beto quitó muy despacio el papel que tapaba una mancha en el centro de la tabla.</p>
+<p>—Han de salir todas así de la fábrica.</p>
+<p>—La de mi hermana la hizo mi papá con una puerta del ropero.</p>
+<p>La señora levantó el lado de la tabla. Tenía un hoyo del tamaño de un ojo donde antes habría estado la cerradura. De ese lado, vista al revés, la mancha parecía una casa con ventanas.</p>
+<p>—Descansa los pies en el banco, Lupe —le dijo a su compañera—. Aquí estuvo toda la mañana.</p>
+<p>Beto esperó a que volviera a sentarse. Se le habían ido las orejas hacia atrás, cosa que sólo hacía cuando trataba de escuchar alrededor de una pared.</p>
+<p>—Mi mamá dijo que no la quería en medio —explicó.</p>
+<p>—En medio de su patio.</p>
+<p>Beto asintió. Llevaba un pedacito de mantel enrollado en el bolsillo; lo sacó, lo puso entre un vaso de plástico y la tabla y les preguntó si querían algo. La señora le pidió dos sillas. Al rato volvió con una, que cargaba golpeándose los talones, y se fue por otra. Nela aguardó a que se alejara para reírse. La primera señora se tapó la boca con el extremo de su rebozo.</p>
+<p>En la segunda vuelta Beto se quedó sin aire antes de alcanzar la entrada. Kik vio que la silla empezaba a deslizarse entre sus manos. Podía sostenerla en el aire para que toda la cuadra viera lo que pasaba cuando un muchacho necesitaba un descanso. Se acercó por el otro lado y agarró un travesaño. Beto dejó de caminar.</p>
+<p>—Yo venía contando la respiración —dijo.</p>
+<p>—¿Cuántas te faltan?</p>
+<p>—Todas.</p>
+<p>Llevaron la silla entre los dos. La señora le quitó un grano de arroz seco del respaldo, se lo mostró al muchacho y le preguntó en qué otra casa había andado su mueble. Era de la mesa del patio, dijo él. Habían comido ahí hasta hacía dos noches. Después su madre la puso contra la pared para remendar una sábana. Al ver las patas de la mesa en el aire, había supuesto que podía llevársela. La señora le dejó terminar. Tenía el mismo lunar que su madre junto al pulgar. Beto fijó la vista en el lunar hasta que ella le quitó importancia con una palmada a la tabla.</p>
+<p>—Si se moja, la secas.</p>
+<p>—La sé secar.</p>
+<p>—Pues ya con eso.</p>
+<p>Kik volvió por la rueda. Beto llevaba toda la mañana diciendo que nadie les había encargado nada. Ahora se arrimó a la pila a preguntar cuántos trapos iba a necesitar, mirando a ver si todavía cabía en la foto que Mara quería dibujar. Mara sacó un lápiz más corto de la tapa del cuaderno y se lo puso detrás de la oreja. Beto lo dejó ahí mientras iba y venía. Cuando se lo quitó para escribir MESA PRESTADA, tuvo que empezar dos veces. La primera vez, debajo de «prestada» había empezado a poner «por Beto». Él había sido el que se la llevó. Todavía no estaba muy claro quién se la había prestado. Dejó el lápiz detrás de la oreja otra vez.</p>
+<p>La pelusa que salía del eje se le pegaba a Nela en los dedos. Mara había traído un cascabel en un frasco y lo sacó para ver si servía para llamar sin usar la campanita de Beto. Tocó una vez. Algo sonó debajo de ellos. Nela se quedó con la rueda en el aire, como si le acabara de oír una voz a la llanta.</p>
+<p>Cuando sonó el segundo cascabel bajo el suelo, aún tenían grasa en los dedos. La reunión de la asociación no terminó: simplemente cambió de asunto.</p>
+<p>Kik se asomó a la escalera por si regresaba Isauro. Beto se quedó detrás de su mesa, con la campanita entre los dedos. Cuando se aseguraba de que la suya no sonara podía oír un golpe mucho más lejos, hacia la pared de la escuela. Se lo dijo a Mara. Ella se subió a la barda para probar si al oído de arriba le llegaba desde el mismo lado. Nela dejó la rueda y se puso de rodillas junto a la pila. A cada ruido metía el brazo una cuarta más.</p>
+<p>—Espera a que Beto me diga —pidió Mara.</p>
+<p>Nela sacó la cabeza más rápido de lo que le dio tiempo de sacar el brazo. Se pegó arriba de una ceja. Beto abrió la boca y al verla alzarse se quedó quieto.</p>
+<p>—Ríete y te echo al frasco —dijo ella.</p>
+<p>Beto le tomó la palabra. Se dobló como para echarse de cabeza dentro. Mara apartó el frasco, que tenía el cascabel de gato en el fondo, y se mordió el labio para no soltarlo. Nela, con la mano todavía en la ceja, se rio primera. El eco tardó lo suficiente para que lo alcanzaran a oír los tres.</p>
+<p>Beto señaló dónde le había parecido oírlo. Mara levantó el cuaderno para que Kik viera una flecha nueva que apuntaba al suelo. Agitó el cascabel una sola vez. Debajo del piso, muy bajito, sonó otro. Luego se oyó un tercero, más lejos, bajo las casas.</p>
+<p>Beto puso la mano sobre el tazón.</p>
+<p>—Si alguien entra por abajo, ¿cómo le cobramos?</p>
+<p>Nela sacó el brazo de debajo de la pila. Traía en la mano una ficha de latón con un agujero. La había encontrado metida en la ranura de desagüe. Tenía la forma de un pan con una mordida en un costado.</p>
+<p>Kik se sentó junto a ella. En lo alto de la calle, Isauro había retirado su cubeta. Bajo el asa marcada seguía habiendo una sombra, pero ahora se movía con él.</p>
+</section>
+</section><div class="chapter-end">⁂</div></article><article id="cap-2" data-chapter="2" aria-label="2. Manual para cobrarle a un eco"><section id="id_2-manual-para-cobrarle-a-un-eco" class="level1">
+<h1>2. Manual para cobrarle a un eco</h1>
+<section id="el-campeonato-de-cosas-que-no-se-deben-perder" class="level2">
+<h2>El campeonato de cosas que no se deben perder</h2>
+<p>El viernes anterior, antes de que el lavadero se convirtiera en una preocupación, Kik había perdido una competencia contra un botón.</p>
+<p>La maestra Julia había pedido a los alumnos llevar un objeto pequeño y explicar por qué era importante. Kik eligió un botón azul que encontró dentro de un cajón. No sabía de qué prenda se había caído, pero le gustaba porque tenía cuatro agujeros y uno estaba torcido. Le parecía el botón más decidido del mundo: si quería ser redondo, podía serlo de todas formas.</p>
+<p>Beto llevó una moneda que tenía dibujado un precio con lápiz.</p>
+<p>—¿Quién le escribió eso? —preguntó Julia.</p>
+<p>—El mercado.</p>
+<p>—¿Qué mercado?</p>
+<p>—El futuro.</p>
+<p>Nela llevó una pieza de metal con una rosca. Julia tuvo que detenerla a mitad de la explicación porque ya estaba desmontando una pata del escritorio para demostrar su utilidad.</p>
+<p>Mara puso sobre la mesa un papel doblado. Al abrirlo había un mapa del camino desde su casa hasta la escuela. No era el más corto. Tenía una panadería, dos árboles que parecían saludarse y una casa donde una señora sacaba las sillas a la banqueta cuando hacía calor.</p>
+<p>—¿Por qué es importante? —preguntó Julia.</p>
+<p>Mara miró el mapa y vaciló.</p>
+<p>—Porque si algún día no quiero llegar a la escuela, igual puedo salir a caminar.</p>
+<p>—Eso no es una respuesta escolar —susurró Beto.</p>
+<p>—Por eso es buena —dijo Kik.</p>
+<p>Julia hizo la pregunta al revés: les pidió que se imaginaran perdiendo el objeto. Nela contestó que buscaría otro tornillo. Beto dijo que encontraría al responsable y le cobraría. Mara tardó tanto en responder que Julia pasó a otro alumno. Kik miró el botón. Al pensar en perderlo sintió una molestia que no correspondía al valor del objeto. Lo que no quería perder era el momento en que había decidido guardarlo.</p>
+<p>Al final de la clase apareció de nuevo el asunto de los zapatos. Beto aseguraba que el suyo estaba perfectamente puesto. Nela dijo que entonces el pie debía de estar al revés. La maestra Julia tuvo que pedirles que dejaran de organizar una votación sobre anatomía.</p>
+<p>Cuando salieron, Mara se quedó detrás de la puerta esperando a Kik.</p>
+<p>—¿Es verdad que podrías encontrar cualquier cosa? —preguntó.</p>
+<p>Kik pensó en el botón, en todo lo que había visto ese día y en lo fácil que sería mirar detrás de cada cajón de la escuela sin mover un músculo.</p>
+<p>—Probablemente.</p>
+<p>—¿Entonces por qué buscaste la goma que se te cayó durante cinco minutos?</p>
+<p>—Porque se me cayó a mí.</p>
+<p>Mara no pareció satisfecha, pero sonrió. Le ofreció el mapa para que lo mirara. Kik encontró la calle donde estaba el lavadero. Mara había dibujado el canal con dos salidas. Una de ellas terminaba, de forma extraña, contra una pared.</p>
+<p>—En mi casa dicen que antes seguía —dijo ella.</p>
+<p>—¿La calle?</p>
+<p>—El agua.</p>
+<p>Kik quiso preguntarle más, pero Beto los llamaba desde el portón. Había decidido celebrar el fin de clases cobrando por salir de la escuela. Julia confiscó su campanita y le pidió que pasara por ella antes de irse.</p>
+<p>A la hora de irse, Beto tuvo que pasar por su campanita. Julia se la había guardado junto con dos aviones de papel y un peine que sacó del pizarrón sin preguntar de quién era. En la fila para recuperarlos había cuatro personas. Tomás se llevaba uno de los aviones aunque los dos eran suyos; pensaba intentar cruzar la cancha con el que tenía las alas completas. La dueña del peine no regresó. Julia puso la campanita sobre la mesa.</p>
+<p>—¿Te has fijado en cuánto tarda en dejar de sonar?</p>
+<p>Beto la alzó por el aro y la agitó. Julia se metió a ordenar unos papeles al mueble del rincón. Beto esperó hasta el último temblor de metal. En el pasillo alguien arrastraba su mochila por el piso y el ruido le tapó el final. Esperó un poco más de todos modos.</p>
+<p>—Seis —dijo cuando la maestra volvió.</p>
+<p>—Ahora prueba a guardarla.</p>
+<p>La metió en la bolsa de la camisa. Daba contra un tornillo que llevaba suelto y volvían a sonar los dos. Sacó el tornillo y se lo pasó a Nela, que esperaba en la puerta. Sonó todavía una vez más. Beto se quedó quieto. Julia esperó con él hasta que se apagó de veras.</p>
+<p>Al salir, Nela le preguntó para qué necesitaba el tornillo. Beto le dijo que no se lo había dado. Ella abrió la mano para devolverlo. Él miró lo que había allí. Era el único tornillo que habían encontrado de una placa floja junto al portón. Su plan había sido desatornillar los otros tres para ofrecerlos en paquete. Desde que Julia le pidió que se la guardara, le había entrado una extraña felicidad de llevarse su campana y saber que iba a sonar afuera. Dejó de reclamar el tornillo. Nela lo regresó al portón y lo apretó con la moneda que Beto acababa de exhibir ante todo el salón. El lápiz del precio se borró por un lado.</p>
+<p>—La quiero para el lavadero —dijo él.</p>
+<p>Nela le devolvió la moneda.</p>
+<p>—Pues llévala. Tiene el mismo valor.</p>
+<p>Se fueron caminando junto a la pared de la escuela. El sol dividía el piso a la mitad y Beto iba por la raya; cada vez que perdía el equilibrio, daba un paso hacia la sombra y decía que también contaba. Cerca de la panadería, se cruzaron con Olga. Llevaba los dos panes en una servilleta de tela, uno por fuera. Beto tenía hambre. Miró el dinero y luego el pan. Olga lo vio hacer la cuenta y arrancó con cuidado el extremo tostado de su telera.</p>
+<p>—Mañana ya no va a tronar —dijo, y se lo dio.</p>
+<p>Beto lo partió de nuevo para compartirlo con Nela. Al último pedazo le quedó más miga. Lo mordió sin mirar a quién le había tocado el otro. Nela tardó una cuadra en darse cuenta de que todavía estaba comiendo, de poquito en poquito, con las manos encima de la mochila.</p>
+<p>⁂</p>
+<p>El sábado en el lavadero, después de sacar la ficha de la ranura, pudieron hablar por fin sin que la rueda de la bicicleta se cayera contra la pila. Mara tomó el frasco para limpiar de adentro la cera que usaba para que el cascabel no chocara con el vidrio en la mochila. La raspó con la uña, la juntó en una bolita y se la pegó al vidrio por fuera. El primer eco del día se había oído tan cerca que la bolita se movía. La segunda vez lo escuchó debajo de las casas, donde el frasco ya no podía saber nada.</p>
+<p>Nela se puso la ficha entre los dientes mientras trepaba al borde de la pila. Mara le hizo una seña.</p>
+<p>—Ya sé que es asqueroso.</p>
+<p>Mara le señaló el bolsillo de su mandil.</p>
+<p>—Tienes dónde guardarla.</p>
+<p>—También tengo dientes.</p>
+<p>Le tendió la ficha. A Mara le gustaba que las cosas desconocidas pasaran primero por una mesa o un trapo. La metió en el frasco del cascabel. Beto abrió su cuaderno de cuentas y escribió DEPÓSITO, con tanto espacio entre las letras que la palabra se comió el renglón.</p>
+<p>Desde allí se veía la parada del autobús, una panadería y la pared larga de la escuela. Del otro lado del lavadero, el canal viejo hacía una curva. Casi nunca llevaba más que bolsas. La escalera de hierro bajaba hasta una compuerta que alguien había pintado de azul por encima del óxido. A la mitad de la escalera, una puerta cuadrada, poco más alta que Nela, parecía la entrada a un baño que nadie quisiera encontrar.</p>
+<p>Pusieron el frasco al sol. La ficha dejó un círculo negro en el fondo. Kik la sacó con un palito. El círculo siguió en el mismo sitio, aunque Mara giró el frasco. Ella contó hasta ocho. Al nueve desapareció.</p>
+<p>Probaron un botón. Nada. Probaron un frijol. Beto insistió en que se anotara el préstamo. Nada.</p>
+<p>—Tal vez es el metal —dijo Kik.</p>
+<p>Nela puso su desarmador donde había estado la ficha. La sombra del mango se movió cuando ella movió el mango.</p>
+<p>—Tal vez está más sucia.</p>
+<p>Beto se quitó un zapato.</p>
+<p>—Tampoco tanto —dijo Mara.</p>
+<p>Kik se fijó en las losas. Entre las manchas del jabón había unas marcas del tamaño de una uña. Las recorrió con un dedo. Una marca junto a cada pila. Tres pilas. Fue a buscar otras dos piedras planas. Sobre la primera marca dejó la ficha y sobre las otras puso las piedras. Mara sacudió el cascabel. Los tres oyeron, debajo, el mismo sonido que antes. Cambiaron la ficha de marca. Esta vez sólo respondieron dos golpes. En la tercera marca, uno.</p>
+<p>—Van de aquí para allá —dijo Mara, apuntando hacia la curva del canal—. Si empezamos más lejos, se saltan los de antes.</p>
+<p>Beto apuntó «tres pisos». Nela le tachó «pisos».</p>
+<p>La señora de la mesa seguía con el pie levantado. Nela se acercó a preguntarle de qué lado corría el agua cuando aún usaban el lavadero.</p>
+<p>—Según dónde parara uno —dijo la mujer—. A mí me enseñaron a enjuagar en la segunda para que el jabón no le cayera a la de abajo.</p>
+<p>Llevó la mano hasta la pila que recordaba. Entre la primera y la segunda faltaba una canaleta. Sólo quedaban dos hendiduras y un borde de cemento que había cambiado de color por la humedad. Del lado de afuera, a la altura de los tobillos, había otra raya. La señora se agachó para señalarla y el brazo le tembló. Mara le alcanzó la silla. La mujer se sentó de frente al borde de la pila, donde podía seguir contando sin desafiar a sus rodillas.</p>
+<p>—A la más chica nos mandaban a sacar las mancuernillas que se iban por el tubo —dijo—. Había que meter la mano por afuera.</p>
+<p>Nela extendió la suya. Tenía una marca de grasa donde había tocado la rueda. Movió el puño para ver si se le borraba la marca. El brazo le cabía por la hendidura, pero el viejo tubo faltaba.</p>
+<p>—No metíamos hasta allá —dijo la señora—. Hasta donde uno pudiera sacarla.</p>
+<p>La otra mujer volvió de la panadería y puso un cuarto de queso en medio de las dos. Se lo habían dado en el mostrador para que lo probara y pensaba esperar a llegar a su casa. Sacó del bolsillo dos servilletas, lo partió con la uña y le dio la mitad. Cuando Beto les quiso acercar el vaso que había dejado encima de la mesa, lo olfatearon las dos. Había guardado un poco de aceite en él para la rueda.</p>
+<p>—Si le van a echar eso a la ensalada, avísenme —dijo Beto.</p>
+<p>Se llevó el vaso. Atrás del lavadero, en una banqueta larga con un escalón a cada lado, buscó uno de los botes del municipio donde tirar la grasa. Un hombre de botas estaba tratando de despegar un chicle del letrero del agua con una espátula. Beto lo conocía porque nunca había conseguido venderle nada. Una vez le había comprado una paleta al niño del puesto de al lado, cosa que Beto tomó por una investigación de la competencia.</p>
+<p>—¿Tiene con qué limpiarlo? —preguntó Beto.</p>
+<p>El hombre miró el vaso y luego el letrero. Se llamaba Rogelio. Se había puesto los lentes nuevos, con un hilo en cada patilla que le llegaba al bolsillo, y le costaba ver al niño tan cerca de la nariz. Le quitó el vaso, lo giró para cubrir el borde con el dedo y lo guardó debajo del letrero. Sacó luego un frasco de vidrio vacío de la caja de herramientas y tendió a Beto una mano sin limpiársela antes.</p>
+<p>—No lo eches ahí. Un vecino llena el bote con agua para los perros.</p>
+<p>Beto guardó el frasco. Pensó en ofrecer llevar un registro de perros y agua. Miró lo que traían las botas de Rogelio en las suelas. A un lado de la banqueta había dejado una mochila con el cierre abierto. Apenas se veía el cuello de una botella adentro, vacío. Beto regresó al lavadero y preguntó a las señoras dónde se podía conseguir agua. Le indicaron el panadero de enfrente. La botella volvió llena hasta el tope. Rogelio tomó un poco antes de cerrarla; de la mano se le cayó un pedacito de goma que todavía no conseguía quitarse. Beto se lo señaló. Rogelio se lo sacudió encima y volvieron a discutir de qué lado del letrero era más fácil empezar.</p>
+<p>En el lavadero, Mara y Nela vieron desaparecer las sillas antes que a las mujeres. Una empujaba la otra para atravesar el borde de la banqueta. Ya sin ellas, el largo de las losas parecía más grande. Sobre la mesa, el frasco del cascabel proyectaba la sombra de una mujer que no estaba allí. Kik acercó la mano para precisar qué veía y la sombra se movió. Era la señora de la silla al pasar por delante del sol, fuera de su campo de vista. Cuando la mujer dobló la esquina, la sombra desapareció al instante.</p>
+<p>—Una normal —dijo Mara, y no lo apuntó.</p>
+<p>Quisieron comprobar si el camino se podía recorrer de vuelta. Mara tenía el lápiz puesto sobre el sitio donde pensaba dejar una marca antes de probar. Beto trajo un cordel.</p>
+<p>—Pon que tuve yo la idea de sacarla con esto.</p>
+<p>—Cuando salga.</p>
+<p>—Ya lo apuntarás cuando lo haga Kik.</p>
+<p>—Yo ni sé qué van a hacer —dijo él. Se había asomado a la escalera donde Isauro cubrió la sombra del pan.</p>
+<p>Beto ató el cordel al agujero. Pensó esperar a que Mara levantara el lápiz. Vio que ya lo iba a hacer y bajó de golpe la ficha por la rejilla del canal. Se oyó un roce, como cuando alguien mete el pie en un zapato mojado. El cordel se estiró.</p>
+<p>Nela se arrodilló y sacó de su mandil una regla para medir cuánto entraba. Kik vio la cuerda correr entre los dedos de Beto y alcanzó a poner el zapato encima. Al otro lado tiraban sin sacudidas. Era peor que si alguien se hubiera puesto a dar jalones.</p>
+<p>—Suelta —le dijo Nela a Beto.</p>
+<p>—Ya mero la saco.</p>
+<p>—Me estás jalando la pierna, Beto.</p>
+<p>Él miró por encima de la rejilla. Había pasado el cordel entre dos barrotes y Nela tenía el tobillo junto al más bajo. La cara de ella estaba a la misma altura que la raya de barro que se le iba dejando en el pantalón. Beto abrió una mano. Con la otra seguía agarrado.</p>
+<p>Kik apretó el zapato. Habría sido fácil ver qué tiraba, como era fácil levantar la cubeta. Lo difícil era que para ver tendría que abrir la puerta cuadrada. La escalera temblaba. Nela tenía una pierna metida entre dos barrotes y él no sabía qué había del otro lado.</p>
+<p>—Tengo unas tijeras —dijo.</p>
+<p>Nela se las sacó del bolsillo antes de que acabara de hablar. Cortó por encima del zapato. El extremo se fue hacia abajo con la ficha. Le quedaron dos hebras de cordel encima del barro. Cuando Beto se agachó por ellas, Nela le quitó la regla de arriba de la rodilla.</p>
+<p>—La próxima vez me dices —dijo. Sacó la pierna sin que él pudiera darle la mano.</p>
+<p>El silencio que siguió hizo que todos miraran la rejilla. Entonces Mara se dio cuenta de que alguien en la calle había dejado de hablar a media frase.</p>
+<p>Una mujer con una bolsa de mandado miraba la panadería de enfrente. El panadero le sostenía la puerta.</p>
+<p>—¿Pasaba por algo, señora? —dijo.</p>
+<p>Ella miró la bolsa.</p>
+<p>—Vine a lo que venía.</p>
+<p>Dio media vuelta. Kik la reconoció cuando se acomodó el pelo con el dorso de la mano. Era la señora Olga, que siempre compraba dos teleras. Una se la comía de regreso. Nunca había vuelto a su casa con las dos.</p>
+<p>Nela se limpió las rodillas.</p>
+<p>—Voy por ella.</p>
+<p>Beto cerró el cuaderno.</p>
+<p>—¿Y la ficha?</p>
+<p>Por un momento ninguno dijo nada. Después Beto se puso el zapato al revés y salió detrás de Nela.</p>
+</section>
+</section><div class="chapter-end">⁂</div></article><article id="cap-3" data-chapter="3" aria-label="3. El cuaderno de los mandados"><section id="id_3-el-cuaderno-de-los-mandados" class="level1">
+<h1>3. El cuaderno de los mandados</h1>
+<section id="la-pelota-que-volvió-por-otro-camino" class="level2">
+<h2>La pelota que volvió por otro camino</h2>
+<p>El jueves anterior, en la cancha, no sucedió nada sobrenatural durante casi una hora. Lo extraordinario fue que Beto aceptara jugar de portero.</p>
+<p>—El portero debería cobrar por gol detenido —dijo.</p>
+<p>—Entonces te vas a hacer rico quedándote parado —respondió Nela.</p>
+<p>Kik jugaba en el equipo de Mara, aunque a Mara no le gustaba que la escogieran para ningún equipo antes de explicar las reglas. Se había puesto de acuerdo con otros dos compañeros para marcar las porterías con mochilas. Uno de ellos, Tomás, llevaba los cordones tan largos que cada cinco minutos tenía que detenerse a amarrárselos. La otra, Luz, tenía una risa que se escuchaba desde la tiendita, incluso cuando no encontraba gracioso nada en particular.</p>
+<p>—Si la pelota toca la pared, sigue —decidió Mara.</p>
+<p>—¿Y si se va al canal? —preguntó Luz.</p>
+<p>—Entonces la perseguimos por arriba. Nadie baja.</p>
+<p>Kik estuvo a punto de proponer que la pelota volviera sola. Se imaginó el balón saliendo por encima de la barda y bajándole justo al pie. Iban a querer que fuera por él todas las veces. Ese día llevaba tres jugadas sin que se la pasaran. Se guardó la idea y le gritó a Mara que ya estaba libre.</p>
+<p>A los diez minutos, Tomás metió el mejor gol de su vida en su propia portería. Beto lo celebró tanto que Luz pidió un tiempo fuera para explicarle que los goles ajenos también eran goles en contra. Nela se cruzó de brazos y se negó a continuar hasta que alguien aceptara volver a contar desde cero.</p>
+<p>—Eso no es justicia —protestó Beto—. ¡Eso es contabilidad creativa!</p>
+<p>—Entonces no la hagas tú.</p>
+<p>Kik se reía tanto que falló un pase fácil. La pelota pasó entre sus pies, golpeó la mochila de Mara y cayó detrás de la barda del patio. Todos corrieron a buscarla. El balón estaba junto a la puerta de la panadería, seco, a pesar de que entre ambos lugares había un tramo embarrado y un canal estrecho.</p>
+<p>—Rebotó —dijo Tomás.</p>
+<p>—No tiene dónde rebotar así —respondió Nela.</p>
+<p>Mara se agachó a observar el barro. No había huellas redondas entre la barda y la puerta. En cambio, una sombra con forma de pelota permanecía al pie del muro. Nadie quería tocarla.</p>
+<p>Luz fue la primera en hacer algo útil: recogió el balón verdadero y se lo entregó a Tomás.</p>
+<p>—Jugamos en la parte de arriba —dijo—. Aquí pasan camionetas.</p>
+<p>Nela quiso quedarse a medir la sombra; Mara quería dibujarla. Beto se preocupaba por quién se responsabilizaría de la pelota si ahora existían dos. Kik observó que la sombra parecía esperar algo. La tentación de preguntarle directamente qué era le pasó por la cabeza y se fue.</p>
+<p>—Podemos volver mañana con gis —propuso.</p>
+<p>Se alejaron juntos. A mitad de la cuadra, Luz le preguntó a Tomás qué había sentido al meter un gol contra su equipo. Él contestó que, por una fracción de segundo, había sido una persona muy feliz. Nadie discutió eso. Hasta Beto aceptó que algunas victorias no se podían cobrar.</p>
+<p>Tomás ya se iba a su casa cuando Luz le preguntó si podía patear otra vez hacia la panadería. Había sentido el ruido distinto al del balón contra una piedra. Estaba casi segura de oír una rueda pasando encima de una tapa. Tomás encontró la pelota entre dos mochilas y la trajo. No tocaron de nuevo la sombra. Regresaron a donde habían estado jugando, en la parte donde los zapatos se les habían llenado de arena, e hicieron un segundo tiro.</p>
+<p>El balón golpeó la barda y se quedó del mismo lado. Tomás lo volvió a lanzar. Luz se puso la mano sobre la frente para mirar arriba, hacia el sol. Había una tubería que salía de la pared con una mancha de agua abajo. La segunda vez, la pelota pegó junto a ella. La sombra buena cayó sobre la tubería y se movió con el balón hasta que Luz lo detuvo con la rodilla.</p>
+<p>—¿Ya? —dijo Tomás.</p>
+<p>—Déjame hacer una cosa.</p>
+<p>Lo mandó hasta la esquina para que oyera un golpe desde ahí y le gritara si el ruido venía de la barda o de la calle. Tomás corrió por arriba, dando un brinco en los charcos que aún no se secaban. Luz hizo rodar el balón sin fuerza. Pegó en la barda. Al cabo de un rato Tomás volvió de la esquina, con el cordón suelto y cobrizo de tanta tierra.</p>
+<p>—Sonó de enfrente. En la panadería. El panadero se asomó creyendo que tocaron.</p>
+<p>Luz quiso saber si él le había dicho que habían estado jugando. Tomás negaba con la cabeza cada vez que ella añadía una palabra, de modo que Luz tuvo tiempo de imaginar tres contestaciones antes de que él respondiera.</p>
+<p>—Le dije que yo lo toqué. Y me dio una bolsa.</p>
+<p>Le enseñó una bolsa de papel doblada dos veces por arriba. El panadero le había pedido que se la llevara a su papá. Tomás la abrió apenas para mirar. Adentro había cuatro panecitos de los que le gustaban a su hermana menor. El sábado, dijo, se los iba a encontrar junto a su plato y a preguntar por qué le habían tocado tan poquitos. Tomás sabía muy bien qué clase de cara iba a poner. Se fue pensando en si guardaría uno debajo de la bolsa para dárselo cuando ella se acabara el suyo.</p>
+<p>Luz le dejó llevar la pelota. Caminó sola por arriba de la calle hasta ver el canal. El agua era espesa junto a una de las rejillas. Le habían dicho que no bajara y se quedó donde se había comprometido a estar. Desde el borde vio un gato ponerse de pie en una ventana de enfrente y perder el interés por ella. Luego los dos oyeron, despacio, un golpecito bajo la calle. Luz lo contó como una vez. Puso la bolsa de Tomás fuera de la cuenta cuando vio que ya iba yéndose hacia su casa. Se lo diría a Mara el día siguiente, si lograban hablar sin que alguien preguntara dónde estaba la pelota.</p>
+<p>⁂</p>
+<p>Dos días después, con la ficha perdida en la rejilla y el cabo del cordel todavía junto al zapato de Beto, lo primero fue acompañar a Olga. Vivía tres puertas arriba de la esquina. Nela la alcanzó por el lado del mandado y le tendió las manos. Olga se cambió la bolsa de brazo para seguir cargándola ella.</p>
+<p>Olga sabía dónde vivía. Sabía que el hijo del panadero le debía veinte pesos y que a su nieta se le caía un diente cada vez que había sopa. Sostuvo, durante el trayecto a casa, que había salido a comprar jabón. Cuando Nela le mostró las migas en la bolsa, se enojó.</p>
+<p>—A lo mejor se me antojó antes. ¿A ti nunca se te pasa un antojo?</p>
+<p>Nela habría dicho que sí si Beto no se hubiera adelantado.</p>
+<p>—¿Se le pasa siempre a la misma hora?</p>
+<p>Olga le cerró la puerta.</p>
+<p>Se quedaron en la banqueta. Nela sentía todavía en las tijeras el golpe que había dado el cordel al cortarse. Podía abrir un reloj sin perder un tornillo, pero nadie le había enseñado qué hacer con una pregunta a la que una persona le cerraba la puerta.</p>
+<p>Beto sacó el cuaderno. Nela se lo quitó antes de que escribiera el nombre de Olga.</p>
+<p>—¿A ti te gustaría que pusieran ahí las veces que se te olvida algo?</p>
+<p>—Nunca se me olvida nada.</p>
+<p>—Tienes el zapato al revés.</p>
+<p>Kik se rio antes de verle la cara. Beto se sentó en la banqueta y jaló de los cordones hasta apretarse el pie. Tuvo que empezar por aflojar lo que acababa de hacer. Nela se sentó a su lado con el cuaderno sobre las rodillas. Vio dónde había alcanzado a poner la primera letra de Olga. Dobló esa hoja bajo las demás.</p>
+<p>—Ibas a decirme que no la bajara —dijo Beto.</p>
+<p>Mientras la ficha aún estaba en su mano, Nela sólo había querido que esperara a que ella pudiera verla desde abajo. Le iba a contestar cuando se abrió la puerta. Dejó el cuaderno entre ambos y le dio con un dedo en el pie del zapato suelto, para que se lo cambiara de una vez.</p>
+<p>—Si te sobra una hoja, préstamela —dijo Olga.</p>
+<p>Beto arrancó una de las del centro. Olga escribió algo de pie, dobló el papel y se lo guardó en el delantal.</p>
+<p>—Ya. Si se me vuelve a pasar, me lo encuentro yo.</p>
+<p>—¿Puedo apuntar sólo dónde estaba usted? —preguntó Nela—. La esquina. Sin su nombre.</p>
+<p>Olga se frotó la mejilla. Les pidió que no escribieran la hora, porque a esa hora llamaba su hija y jamás iba a creer que a su madre le hubiera importado más el pan que la llamada. Luego les dijo que podían apuntar la hora. Que su hija tampoco era tan importante.</p>
+<p>Kik se acordó entonces de la orilla para el mantel. Había dejado la bolsa de Teresa sobre un poste bajito en el umbral y llevaba toda la mañana pasándole por delante. Al volver por ella, la orilla estaba por fuera. El gato de la casa de la esquina se había acostado encima, con un borde de tela enrollado alrededor de la pata. Cuando Kik se agachó a recuperar la bolsa, el gato movió la pata y se estiró de lado. Dejó al descubierto un agujero de los pequeños, hecho con las uñas o con los dientes. Kik juntó los hilos entre sus dedos. Parecía muy fácil poner el tejido como había estado antes de que el gato lo viera. Casi se lo entrega a Olga así. De estar sola en su casa, ella se habría sentado a deshacer la primera costura porque lo que quería era abrir más los dobleces. Se le ocurrió dejar el agujero como lo habían encontrado y preguntarle.</p>
+<p>Olga abrió la puerta con los lentes bajos. Después de que los niños se alejaron había sacado una olla de abajo del fregadero y la había llenado de agua. Le había puesto un huevo. Ahora tenía tanta prisa por hervir el huevo que había salido a ver si el agua hacía ruido desde la banqueta.</p>
+<p>—¿También vienes a preguntarme por el pan?</p>
+<p>Kik sacó la orilla. Le enseñó el agujero, dando la explicación con los dedos alrededor de la tela y dos veces la palabra «gato». Olga le dijo que, si volvía a dejar un recado sobre un poste, tuviera la bondad de ponérselo en el rabo mismo. Tiró un poco de un hilo de la orilla. La tela se frunció en una esquina y se deshizo por otra.</p>
+<p>—Por este lado lo iba a cortar —dijo.</p>
+<p>Le pidió que esperara. Volvió con dos pinzas y le hizo sostener el mantel contra el marco de la puerta mientras ella calculaba la medida. Kik juntó una orilla con la otra. Se puso de puntas para no arrastrarlo. Se le cansaron ambos brazos. En el patio la olla empezó a sonar sin que se viera el vapor. Olga se metió al rato a quitar el huevo. Kik se quedó con el mantel levantado hasta que volvió con otra pinza. Cuando terminó de ajustarlo, había torcido los dobleces por un dedo. Deshizo la última pinza y se la guardó para otro día.</p>
+<p>—¿Así le pongo a tu mamá? —preguntó. Le enseñó un papel distinto, con el número de puertas anotado abajo.</p>
+<p>Kik leyó el papel. Estaban el largo, el ancho y un costo tachado dos veces. Dijo que sí. Olga lo llevó hasta la banqueta y, como lo vio mirar hacia donde había estado el panadero, le preguntó si quería un pedazo de pan.</p>
+<p>—Esta vez no traje. Mira nada más —dijo antes de que le contestara. Se metió por el huevo.</p>
+<p>Luz venía de la casa de Tomás. Había pasado a recuperar el balón antes de ir a esperar a su madre en la parada. Al ver a Kik con la bolsa vacía, levantó la pelota hasta la altura del hombro. Para que se hiciera a un lado, Kik se pegó a la pared. Luz le preguntó si habían vuelto a oír cosas debajo del suelo. Le contó lo del segundo tiro y el ruido en la panadería. Lo dijo moviendo las manos para que se notara desde dónde lo habían oído cada uno.</p>
+<p>—¿Ya se lo dijiste a Mara?</p>
+<p>—La vi desde la cancha. Me preguntó a qué hora había salido Tomás, y apuntó donde vive y todo.</p>
+<p>Kik esperó. Luz tenía el balón contra el pecho. Un arañazo parecía una uña trazada sobre el cuero.</p>
+<p>—Yo no le dije la casa —añadió.</p>
+<p>Le molestaba que Mara interpretara su noticia como un permiso para ir a preguntar por el padre de Tomás, que llevaba varios días volviendo tarde. Él había dado una vuelta más larga para llevarle el paquete a su hermana. Luz sabía ese detalle porque a veces iba con él. A ella también le gustaba llevarle cosas a su casa. Pero ya estaba a punto de pasar el camión y no tenía ganas de que la siguieran para averiguar si también se había equivocado de calle.</p>
+<p>Encontraron a Mara a mitad de la banqueta, con la libreta apoyada en la rodilla. Luz le pidió que quitara la casa, antes de que Kik se sentara. Mara buscó la página. Tenía dibujados el poste de la esquina y la curva del canal. En el punto donde Tomás se había parado a escuchar quedaba una pequeña flecha. La otra punta se había alargado hasta tres cuadras más allá.</p>
+<p>—¿Así iba? —preguntó Mara.</p>
+<p>—Así iba —aceptó Luz—. Eso es lo que yo te dije. La casa la pusiste tú.</p>
+<p>Mara se quedó con el lápiz sobre la línea. El mapa le había salido bien. Había medido la esquina a pasos suyos para que en el papel le cupiera hasta el poste.</p>
+<p>—Tú también sabes dónde vive —dijo.</p>
+<p>—Sí. Porque me invita.</p>
+<p>Mara tuvo ganas de cerrar la libreta. Le habría gustado que Luz le señalara primero la parte que estaba bien. Buscó a Kik con el rabillo del ojo. Él estaba siguiendo con la uña una rayita del balón. No alzó la cabeza. Luz le enseñó a Mara el punto exacto desde donde Tomás oyó al panadero. Mara cortó la flecha ahí. Frotó tanto la goma que levantó un pelo del papel.</p>
+<p>—Ya quedó.</p>
+<p>Luz se asomó. Dijo que la calle tenía forma de pie. Mara le enseñó cómo se veía de cabeza. Le salió una risa que trató de tragarse antes de que Luz la oyera. Luz la oyó igual. Todavía tenía el balón apretado contra el pecho cuando le propuso medir juntas, otro día, cuánto tardaba un ruido entre dos paredes.</p>
+<p>Todavía no pasaba el camión. Luz le dejó a Kik la pelota. Si se volvía a ir por el canal, le pidió que no dijera que había sido Tomás. Él tuvo ganas de rodarla despacio hacia el sitio donde se les había perdido el jueves. Miró a la niña y se quedó con la pelota en las manos hasta que la vio subir sin volverse.</p>
+<p>—Yo le creo que lo oyó desde allá —le confió a Mara de regreso a las pilas.</p>
+<p>—Yo también.</p>
+<p>Mara sacó una hoja nueva. En su libreta seguía la hendidura del lápiz donde había estado la casa de Tomás. Le dio vuelta y alisó el papel con la palma antes de decidir dónde hacía falta empezar.</p>
+<p>En el lavadero, Mara había dibujado dos mapas. Uno tenía el canal, las tres pilas y la escalera. El otro, el recorrido que hacía el agua de la escuela cuando llovía. El primero lo había trazado desde arriba. Para el segundo había seguido con el lápiz el sonido del agua que corría por una tubería, hasta que la perdió detrás de la panadería.</p>
+<p>—Las dos cosas llegan a la esquina —dijo Nela.</p>
+<p>Kik tocó el punto con la uña. Quería contarles que aquella mañana había visto lo del pan. Le daba vergüenza reconocer que llevaba horas esperando a que Isauro dijera algo primero.</p>
+<p>—Yo vi una sombra ahí —dijo—. Antes de la ficha.</p>
+<p>Desde la mesa, Beto levantó el lápiz.</p>
+<p>—¿De quién?</p>
+<p>—De mi pan.</p>
+<p>Beto tomó aire para decir algo.</p>
+<p>—A mí me dejaste bajar la ficha. ¿Ya sabías eso?</p>
+<p>Kik recordó el zapato encima del cordel y la pierna de Nela. Dijo que sí. Beto lo miró esperar el resto. El resto era que Kik había querido tener una cosa que contar cuando los otros tres ya hubieran visto lo mismo que él. No supo decirlo. Beto abrió el cuaderno detrás de la hoja arrancada y escribió «PAN» con letras todavía más grandes que las del depósito.</p>
+<p>Antes de cerrar, Nela usó un gancho prestado por el panadero para recuperar la ficha que había quedado atrapada en la rejilla del canal. La envolvió en un pañuelo y decidió que no volverían a atarle un cordel.</p>
+<p>A la hora de cerrar, apareció Teresa con una caja de hilos y dos agujas clavadas en la manga. Había venido a buscar a Kik y se encontró a cuatro niños midiendo el desnivel de la calle con una botella a medio llenar. Se quedó un rato a sostenerles la botella. Al ver el dibujo de Mara, le dio la vuelta.</p>
+<p>—Ése era el barrio cuando yo era chica. Había dos salidas del canal. La otra va por debajo de la escuela.</p>
+<p>Mara le mostró dónde terminaba su raya.</p>
+<p>—En la panadería hicieron un muro cuando cerraron el lavadero por dentro —dijo Teresa—. La salida sigue del otro lado. Pregúntenle al que tenía la llave.</p>
+<p>Los cuatro miraron hacia la esquina. Isauro estaba sentado al borde de la escalera. La llave de hierro le brillaba en la mano. Tenía los pies en el primer escalón. Miraba hacia abajo con la atención de alguien que espera que le contesten.</p>
+</section>
+</section><div class="chapter-end">⁂</div></article><article id="cap-4" data-chapter="4" aria-label="4. Debajo de la mesa"><section id="id_4-debajo-de-la-mesa" class="level1">
+<h1>4. Debajo de la mesa</h1>
+<p>La sombra debajo de la mesa tenía demasiado pelo.</p>
+<p>Kik lo advirtió cuando volvió por el tazón de Beto. Entre las patas de la mesa asomaba el perfil de una cabeza oscura. Vio una oreja, después un cuerno, después tres. Ocho ojos se abrieron de dos en dos. El último par parpadeó con sueño.</p>
+<p>—Se me cayó un frijol —dijo Kik.</p>
+<p>La cabeza se hizo a un lado. Había mucho más cuerpo donde terminaba la sombra de la mesa. Kik metió la mano y encontró el frijol junto a algo que parecía una pezuña.</p>
+<p>—¿De qué tamaño es usted?</p>
+<p>—Depende de cuánto me inviten.</p>
+<p>Kik miró el tramo de sombra que quedaba entre la mesa y la pared. Le puso una piedra a una pata floja, para que la mesa no se venciera hacia ese lado.</p>
+<p>—Hay espacio.</p>
+<p>La criatura se acomodó. Tenía cabeza de cabra y un gesto cansado alrededor de los ojos que Kik conocía de su padre cuando regresaba del trabajo. Uno de los cuernos raspó una raya en la madera.</p>
+<p>—Soy El —dijo.</p>
+<p>—¿El qué?</p>
+<p>El cerró dos ojos. Los otros seis lo miraron con paciencia.</p>
+<p>—Eso mismo.</p>
+<p>Desde arriba de la mesa se acercó un golpecito. Kik sacó la cabeza. Un perro había dejado caer al suelo un pedazo de palo. Puso una pata encima para que Kik no se lo fuera a quedar y miró con interés el hueco debajo de la tabla. El recogió las pezuñas. El perro volvió a coger el palo y huyó hasta la mitad de la calle. Lo soltó allí y se tumbó delante, con la barbilla en el suelo.</p>
+<p>—¿Le tiene miedo? —preguntó Kik.</p>
+<p>—A mí me trajo el palo.</p>
+<p>—Entonces le tiene miedo a que no se lo tire.</p>
+<p>El levantó un faldón de sombra de un costado de la mesa. La sombra se alargó por una de las juntas de las losas hasta tocar el palo. Lo empujó menos de lo que avanzaría una hormiga en un día muy triste. El perro dio un salto entero para atraparlo. Corrió a tumbarse al mismo sitio. Esta vez lo sujetó con las dos patas. Miró a El cuando quiso empujárselo de nuevo.</p>
+<p>—Se lo quería quedar —dijo él.</p>
+<p>—Desde antes.</p>
+<p>Por la calle cruzaban personas que Kik reconocía de vista. La panadería recibía una carretilla de harina. Un panadero hizo una seña con la mano y el hombre de la carretilla la entendió como una indicación de seguir hasta el escalón. Se detuvo al oír el grito del panadero. Los dos se quedaron un momento con los sacos ladeados, cada uno haciendo fuerza hacia un sitio distinto. Kik podía oír cómo un metal suelto de la rueda golpeaba el escalón. El seguía mirando al perro. Tenía los ojos de arriba más juntos, como si se esforzara por ver un punto apenas fuera de vista.</p>
+<p>—¿Va a quedarse aquí mucho tiempo?</p>
+<p>—Hasta que se me seque un hombro.</p>
+<p>Kik no alcanzaba a ver los hombros. Se acostó sobre un costado e inclinó la cabeza hacia el piso. Después de los cuernos había pelo hasta cierta altura y luego se oscurecía de golpe. En ese lugar la sombra de la mesa tenía un ruido distinto. En la orilla de la última pila, una gota que caía del tubo sonaba una vez. Más adentro sonaba en una superficie que no podía ver, con una resonancia de patio cerrado. Kik volvió a levantar la cabeza porque se le estaba metiendo pelo de El por la nariz.</p>
+<p>—¿Por qué está mojado?</p>
+<p>—Sostuve una puerta con el hombro. Un amigo había ido por su chaqueta. Cuando volvió, trajo además la de su hijo y el banco donde solía dejarla para que se secara.</p>
+<p>El estiró un poco una mano. Tenía la muñeca ancha, con una raya de agua entre el pelo. Acercó un dedo al límite de la sombra. Cuando puso el dedo al sol, se lo vio más claro por debajo.</p>
+<p>—¿Y cómo llegó usted desde allá hasta mi mesa?</p>
+<p>—Desde la mesa hasta el lugar donde se mojó mi hombro hay menos camino de lo que parece.</p>
+<p>Kik se quedó mirando la juntura a la que había llegado el perro. La distancia entre el borde de la mesa y el fondo de la sombra se podía doblar en sitios concretos. Rozó el suelo con dos dedos y siguió por debajo de las baldosas hasta el borde de la junta. Lo que había atrás no se limitaba a los cinco pasos que daba para llegar a la pared. Había un pasillo estrecho que olía a corteza mojada, abierto todavía por el lado donde el amigo de El había pasado con su banco. A la izquierda, en lo alto, algo pesaba del modo en que pesa el mar sobre el fondo, con toda su agua en silencio. Kik retiró los dedos. Se le ocurrió ofrecer llevar la mesa al otro extremo y ver allí qué hacían las patas, pero se acordó de la señora del lavadero y del trapo que Beto tenía que traer para secarla.</p>
+<p>—Ese sitio queda a oscuras hasta cuando es de día —dijo Kik.</p>
+<p>El echó hacia atrás dos cuernos para poder ver el umbral.</p>
+<p>—Hay temporadas en que se venden naranjas a pleno sol junto a la puerta. En otras te las comes sin verlas. Cuando ando por allá pido que me escojan una que pueda pelarse de una sola vuelta.</p>
+<p>—¿Y se puede?</p>
+<p>—De vez en cuando la escojo yo.</p>
+<p>Carretera abajo una campana grande dio la hora. El último par de ojos de El se cerró antes de que acabaran los golpes. Kik lo vio respirar y apartó el tazón para que pudiera apoyar mejor la mandíbula. A él le salía un silbido cuando se quedaba dormido boca arriba. Se preguntó qué ruido haría El. La sombra se le movió en las manos como cuando una manta grande encuentra todos los pies debajo.</p>
+<p>Kik se sentó en el suelo. Puso el frijol entre ambos. Al rato le preguntó por la cubeta de Isauro.</p>
+<p>—Esa sombra no era mía —dijo El—. Yo cuido lugares donde las cosas pueden quedar a oscuras. Alguien ahí abajo lleva un tiempo haciendo sombras que se quedan a plena luz.</p>
+<p>Kik levantó el tazón para mostrarle la calle. Desde allí se veía la parte alta de la escalera del canal. El viejo había bajado. Una figura delgada permanecía sentada en el borde.</p>
+<p>—¿Puede ver qué hace don Isauro?</p>
+<p>—En el escalón, sí. Más allá tendría que meterme en una sombra que cerró él.</p>
+<p>Kik se tumbó boca abajo y acercó el ojo al borde de la losa. Debajo del hierro sonó una voz. Era una voz pequeña que dijo: «Puedo llevarte». Isauro respondió algo en un susurro. Las palabras se perdieron detrás de la puerta.</p>
+<p>—Yo puedo abrirla —dijo Kik.</p>
+<p>Puso la mano plana sobre la losa. Sentía la escalera, el canal y el cerro detrás de las casas con la claridad con que sentía la piedrita que se le había metido en el calcetín. Podía separar el suelo de la puerta en un solo movimiento. Después tendría a Isauro delante, con la boca abierta, y sabría qué hacer si de allí salía agua. Todo lo que necesitaba para hacer eso estaba en su mano.</p>
+<p>Isauro habló más fuerte.</p>
+<p>—Dame un minuto. Yo puedo decidir.</p>
+<p>Kik quitó la mano de la losa.</p>
+<p>—Me da miedo que diga que sí.</p>
+<p>—A mí me daría miedo enterarme de que mi minuto no cuenta —dijo El.</p>
+<p>Kik levantó la barbilla. El minuto duró lo suficiente para que pasara un camión y un hombre al otro lado de la calle sacara a pasear a un perro. A la mitad, Kik tuvo que sentarse sobre sus manos.</p>
+<p>A los treinta segundos, Kik empezó a contar los que le faltaban. Al llegar a siete se descubrió arriba de la mesa, con un pie cerca de la pata que había calzado. Abrió la mano derecha para dar un salto. Le pareció que oía otro ruido en la puerta. Por debajo del agua sabía dónde empezaban los barrotes de la escalera. Podría poner la mano en la chapa sin bajar él mismo, pasar entre el hierro y el agua y separar la puerta del marco. Dejó que el tacón bajara de nuevo a la tabla. La pata dio un crujido. El levantó un poco la cabeza. Llevaba un hilo de la tabla pegado a uno de los cuernos.</p>
+<p>—Le queda un minuto largo —dijo Kik.</p>
+<p>—A él también.</p>
+<p>Pasó una señora que venía de la parada con dos garrafas vacías. Miró a Kik por si se quería ganar una moneda ayudándola a cruzar. Kik movió la cabeza hacia la escalera y ella siguió. La garrafa de adelante le rebotó en la pantorrilla. Le hizo sitio contra la otra y llegaron a la esquina más juntas. Kik trató de no pensar en ayudarla a ella tampoco. La señora dejó las dos junto al poste, se sentó encima de una y empezó a buscar algo en la bolsa. Le sonó el teléfono dentro. La señora contestó. Dijo que sí, que lo había visto, y que podía verse otra vez a la tarde si de veras querían. Durante unos segundos no se oyó nada debajo de la calle. Kik se imaginó a Isauro con el dedo encima de la ficha y pensó que a lo mejor él tampoco escuchaba los dos garrafones.</p>
+<p>—Yo a veces me voy —dijo El.</p>
+<p>Kik lo miró. Tenía la mandíbula apoyada con cuidado entre las juntas del piso.</p>
+<p>—¿Aunque falte lo que vaya a hacer alguien?</p>
+<p>—Si me lo pide.</p>
+<p>Recibieron un último ruido de hierro. La mano de Kik se relajó antes que el resto del cuerpo. Dejó de sentir la piedra dentro del calcetín. Con el pulgar y el borde de la suela, empezó a mover el zapato para ver si podía sacarla.</p>
+<p>Cuando Isauro subió, traía la llave húmeda. Kik se levantó, aliviado. Después le vio la cara. Había algo que Isauro intentaba decir con los labios apretados. Al final se guardó la llave en el bolsillo y se fue a su casa.</p>
+<p>En el escalón donde había estado quedó su sombra, con la cabeza gacha. Levantó la mano como para pedir que la esperaran. Duró nueve latidos. Cuando desapareció, en el hierro quedó pegado un círculo oscuro que Kik raspó con la uña. Era un pan con una mordida.</p>
+<p>Debajo de la mesa, El seguía sentado. Kik volvió con la ficha rescatada por Nela y se quedó a su lado. Por primera vez desde que se conocían, cerraron los ojos al mismo tiempo.</p>
+</section><div class="chapter-end">⁂</div></article><article id="cap-5" data-chapter="5" aria-label="5. Donde termina el patio"><section id="id_5-donde-termina-el-patio" class="level1">
+<h1>5. Donde termina el patio</h1>
+<section id="una-visita-que-no-cabía-en-el-cuaderno" class="level2">
+<h2>Una visita que no cabía en el cuaderno</h2>
+<p>Antes de regresar con don Isauro, Kik acompañó a Nela a la ferretería. El dependiente había puesto en la vitrina un cartel que decía NO SE FÍA, acompañado de otro, escrito debajo, que decía PREGUNTE SIN COMPROMISO. Nela opinaba que ambos carteles tenían una discusión pendiente.</p>
+<p>Buscaba una arandela para la bicicleta. Llevaba la vieja guardada en una bolsita de tela y había dibujado su forma con lápiz. Beto se ofreció a negociar el precio. Nela se negó porque todavía le debía un favor de cuando había querido cobrarle intereses por prestarle una cuerda.</p>
+<p>En la banqueta, una mujer bajaba dos cajas de un triciclo y trataba de sujetar con el codo una bolsa de naranjas. Mara se acercó a recoger las que habían rodado. Kik tomó la caja inferior, que parecía más pesada, y la dejó en el suelo. La mujer le dio las gracias sin preguntarle cómo había podido levantarla.</p>
+<p>—¿Y ustedes de quién son? —preguntó.</p>
+<p>—Depende de quién venga a reclamar —dijo Beto.</p>
+<p>La mujer soltó una carcajada. Era la primera persona adulta en todo el día que se había reído de una broma de Beto, y él miró a los demás para asegurarse de que lo hubieran presenciado.</p>
+<p>El dependiente, que oía la conversación desde adentro, sacó una caja de arandelas y se la dejó a Nela en el mostrador. La mitad de los círculos eran de una medida y la otra mitad de todas las demás. Para escoger la que necesitaba, ella tomó sitio donde la luz pegaba en el vidrio. Beto se entretuvo con las bisagras de un exhibidor. Se abrían y cerraban todas a la vez porque alguien las había puesto en una tira de madera. Al hacerlo por tercera vez, se le cayó la tira. Sonó como dieciséis puertas juntas. El dependiente lo miró por primera vez por encima de los lentes.</p>
+<p>—A ésas no tienes que enseñarles a cerrar.</p>
+<p>Nela había comprado tuercas ahí desde que era demasiado baja para que el dependiente le viera la cara. Sacó de la bolsa la pieza vieja y la puso sobre el vidrio. Le faltaba una orilla. La última vez que la quitó, había puesto debajo un trapo para que no se le perdieran las partes. Las partes no estaban en el trapo, ni en las grietas del patio ni debajo del mueble junto al que siempre aparecían los calcetines. Sabía que, si ahora se llevaba una pieza de la medida que le pedían, podría meterla en el eje y pensar el resto con la bicicleta enfrente. El dependiente tomó una entre los dedos. Era del grosor de la suya por un lado y más chica por el otro.</p>
+<p>—Ésta baila menos —dijo.</p>
+<p>Nela puso el borde de la vieja contra la luz. En cada rayita aparecía un espacio claro, delgadísimo.</p>
+<p>—La de abajo —dijo.</p>
+<p>El hombre le dijo cuánto costaba y volvió a ponerla en el vidrio. Nela empezó a contar lo que tenía en la palma. Podía comprar esa pieza o dos de las más baratas. Lo había discutido de camino con Beto durante una cuadra entera. Ahora ya no le preguntó.</p>
+<p>Nela compró finalmente la arandela con sus ahorros. Era distinta de la anterior por una fracción de milímetro. Al salir, se la mostró a Kik.</p>
+<p>—Mi hermano podría irse a comprar otra bicicleta. Pero ésta la estamos arreglando nosotros.</p>
+<p>Al guardar el cambio oyó a alguien carraspear. En el umbral se había asomado su hermano. Venía de la panadería de su tía y traía una marca blanca en la espalda, a la altura en que la mesa de amasar le ponía siempre polvo en la camisa. Tenía un paquete que mantenía derecho entre las manos. Le pidió al dependiente una llave para el pedal.</p>
+<p>—Eso se endereza con el tubo de casa —dijo Nela.</p>
+<p>Él puso el paquete en el mostrador. Bajó el papel hasta mostrarle un pastel pequeño, azul por arriba, con una línea vacía en el centro.</p>
+<p>—La tía me dio esto. Si lo ponemos sobre el asiento vuelve a llegar chueco.</p>
+<p>—En el asiento no se carga.</p>
+<p>—En mi espalda tampoco, pero eso ya lo aprendí.</p>
+<p>Nela le alcanzó la llave que el dependiente tenía junto a la caja de arandelas. Cuando él fue a pagarla, ella se la pidió de vuelta y le dijo que primero fueran a probar el tubo de casa. Él miró el reloj de la ferretería, que llevaba atrasado desde que cambiaron al dueño.</p>
+<p>—El domingo tengo que abrir temprano —dijo.</p>
+<p>Habían quedado de arreglar la bici entre los dos. Él quería usarla para el reparto de pan de la tía durante las vacaciones. Nela había imaginado una primera vuelta sin recados, por la calle recta que daba al canal. Quiso preguntarle a qué hora iba a llegar el domingo. Le preguntó cuánto pesaba el pastel.</p>
+<p>—Tú lo puedes llevar. A mí me toca la bicicleta.</p>
+<p>Nela cargó el paquete hasta la puerta. Se le torció hacia un lado. Volvió a ponerlo derecho y se quedó con él una cuadra, hasta que su hermano pudo alcanzarla. A mitad de camino le soltó que el pedal se había dado contra el poste porque había dejado pasar a un niño y arrancó sin poner el pie bien. A Nela se le había ocurrido que había usado la rueda antes de pedírsela. Quiso saber si habían cruzado por la herrería o por donde vendían jugos. Le alegró que pareciera una pregunta que podía contestarse.</p>
+<p>Kik se quedó pensando en eso mientras caminaban a casa de Isauro. No había nada grandioso en reparar una rueda, pero Nela llevaba tres días probando piezas y todavía se le iluminaba la cara al encontrar una que encajaba.</p>
+<p>—¿Tú no te cansas de hacer las cosas difícil? —preguntó él.</p>
+<p>Nela le entregó la bolsa.</p>
+<p>—¿Tú no te cansas de poder hacerlas fácil?</p>
+<p>Kik abrió la boca y la cerró. Todavía tenía la bolsa. Se veía la arandela a través del papel. Bastaba alargar un poco el agujero para que entrara hasta donde Nela quería. Ya tenía el pulgar en el borde.</p>
+<p>—Dámela —dijo Nela.</p>
+<p>Kik levantó la vista. Se le había ocurrido que podía hacer sólo esa parte y decirle que acabara el resto con su hermano. Ella le quitó la bolsa de un tirón. La arandela pegó en una de sus uñas. La apretó entre los dedos por arriba del papel, igual que si tuviera que detenerla para que no volviera a rodar.</p>
+<p>—Así la escogí.</p>
+<p>Desde un balcón alguien gritó que sus hijos subieran a comer. Beto miró el reloj y calculó que todavía le quedaban veintidós minutos para llegar a casa antes de que su madre descubriera que había entregado su frijol de emergencia como garantía de un préstamo.</p>
+<p>—Tengo que irme —dijo, y salió corriendo.</p>
+<p>Mara lo vio desaparecer por la esquina.</p>
+<p>—Por si te sirve —dijo a Kik—, yo no sé la respuesta a lo que preguntó Nela.</p>
+<p>Kik asintió. Le gustó no ser el único.</p>
+<p>Separados de Beto, Nela les pidió que la acompañaran un momento a dejar la arandela. En su patio había un tubo atravesado en la puerta, con un lazo en medio para que no se secara en la tierra la sábana que tendían abajo. Nela le sacó el tubo. La sábana se venció en dirección a la pila. Mara la atrapó con ambas manos, antes de que un pico tocara el agua.</p>
+<p>—Cada quien tiene un trabajo —dijo Nela.</p>
+<p>—Eso espero —dijo Mara. El jabón le llegó escurrido hasta el codo.</p>
+<p>Kik salió al otro patio a buscar sitio para tender la sábana. En cuanto lo perdieron de vista, Mara abrió la libreta. Quería dibujar los pasos antes de que Nela desmontara algo más. Marcó un círculo en el sitio donde había que meter el tubo. Nela le dijo que si iba a pintar un círculo, se fijara de qué lado quedaba el sol.</p>
+<p>—El sol se mueve —dijo Mara.</p>
+<p>—El tubo no cabe si lo agarras de ese lado. Te da en el poste.</p>
+<p>Nela le giró la libreta con la mano mojada. Quedaron estampadas tres puntas de dedos sobre la raya. Mara la apartó tan rápido que dio con la cadera en la pila. Se le llenó de lágrimas un ojo antes de alcanzarse a enojar de veras.</p>
+<p>—Siempre haces eso con mis cosas.</p>
+<p>Nela se secó la mano en un trapo. Alguien había dejado encima una tuerca vieja. Se la guardó en la palma mientras Mara alisaba con la uña el papel.</p>
+<p>—Puedes poner dónde me pegué el otro día con el poste —dijo—. Yo pongo dónde metemos el tubo.</p>
+<p>Mara volvió a la hoja. Le mostró cómo se dibujaba de arriba un poste para que no se confundiera con el agujero donde tenía que entrar la llave. Nela lo intentó. Marcó dos puntos en la hoja y uno en el poste de veras, que quedó ahí hasta que volvieron a tender la sábana. Mara dio un paso por el espacio entre las dos marcas. Cabía de lado. Nela le hizo repetirlo con el tubo y volvió a reírse cuando Mara tardó en saber por dónde mover primero la cabeza.</p>
+<p>—Ahora te toca a ti —dijo Mara.</p>
+<p>Nela agarró el tubo por donde le había dicho al principio. También se pegó. Mara la vio frotarse la nuca y tuvo el gusto de apuntar eso antes de que acabara de sobársela.</p>
+<p>Para cuando las dos encontraron dónde dejar el tubo, el hermano ya había traído de vuelta el cuadro. Puso el pedal con la raya hacia arriba y apoyó la bicicleta como le indicó Nela. Tubo y pedal entraron uno en otro a medias. Si hacían fuerza así se podía redondear una parte donde después iba la llave. Antes de que él lo intentara, ella le puso la mano encima. Se miraron. Él dejó de hacer fuerza y sostuvo el cuadro con las dos rodillas. Nela giró el tubo del revés. Había tardado tres tardes en aprender dónde ponía su padre los dedos cuando enderezaba algo más duro que él. Buscó ese sitio.</p>
+<p>—Ahora haz tú una fuerza chiquita hacia abajo.</p>
+<p>Al principio sólo bajaron las dos manos. Kik se quitó de donde el tubo los podía alcanzar y llevó la sábana al tendero. De regreso vio que a Nela le patinaba la mano. Iba a decirle que podía sujetar el pedal desde donde estaba. Se metió las dos manos en los bolsillos. El sol daba entre la sábana y el tubo. Se podía ver hasta qué parte le temblaba a ella el nudillo. Al volver, el pedal seguía un poco torcido. A Nela se le había roto un pedazo del puño de la chamarra. Se lo acomodó hacia adentro para que no se le enganchara. Su hermano hizo otra vez la fuerza que le pidieron, mirando el pedal por debajo. Cuando lo soltó, se quedó unos segundos sin apoyar del todo su peso, como si esperara que saliera de golpe. Creyeron que quedaba. Después metieron la llave y comprobaron que sí.</p>
+<p>El hermano de Nela tuvo que irse antes de que pusieran la rueda. Dejó una botella debajo de la mesa con agua para el día siguiente. Nela le dijo que sólo tenía una mañana para usarla si seguían con el eje abierto. Era una mala hora para discutir. Él tenía todavía puestos los zapatos con que trabajaba y se los iba quitando con el pie contrario para entrar a casa. Le propuso llevar los panes con la bici de la tía. Nela quiso saber por qué había desmontado la rueda. Su hermano le dijo que creyó que se iba a distraer y que alcanzaba a volver a ponerla sin que ella lo encontrara. Nela dejó la arandela en una cajita de cerillos, dentro de la bolsita de tela. Le pidió que la buscara a las diez, con la mañana que les quedara de regreso, y la sacara él de la caja.</p>
+<p>—Si ya está puesta, te la vuelvo a quitar.</p>
+<p>Nela rió al oír eso, un ruido por la nariz que habría disimulado si sólo la hubiera visto Kik. Le achicó con los dedos el espacio entre el pedal y la barra. Dijo que a las diez ella misma pensaba medirlo. Al salir vio al hermano probar la cadena con el pie descalzo, como hacían juntos cuando querían saber si el ruido malo venía de la rueda o de algún otro sitio. Esta vez se quedó escuchando hasta que terminó.</p>
+<p>⁂</p>
+<p>Isauro abrió la puerta de su casa con el pie. Llevaba dos tazas en las manos.</p>
+<p>—Si vienes a preguntar por la llave, todavía la tengo.</p>
+<p>—Vengo a enseñarle ésta.</p>
+<p>Kik le mostró la ficha. Isauro puso las dos tazas en el escalón. Del cuello de su camisa sacó un cordón con una chapa muy parecida, redonda, sin mordida.</p>
+<p>—Ésa es de prueba. La mía tiene número.</p>
+<p>Se sentaron en el escalón. Desde allí Kik veía el patio de Isauro, con un limonero tan torcido que uno podía sentarse en él como en una silla. Un tendedero cruzaba el patio a la altura de su cabeza. De él colgaban tres pinzas y un listón amarillo.</p>
+<p>—¿Para qué es el número?</p>
+<p>Isauro hizo girar la chapa sobre el escalón. Dio una vuelta y cayó del lado del uno.</p>
+<p>—Para que el Resguardo sepa a quién le tiene que abrir. Antes había una para cada familia. Ésta es la del encargado. La usábamos cuando había que abrir para todos.</p>
+<p>Era la primera vez que Kik oía el nombre entero. Isauro se lo dijo como quien menciona una farmacia a la que ya no va. De chico había vivido en la parte baja del barrio. Cuando el agua se metió en las casas, él era quien cuidaba el lavadero y tenía la llave. Abrió la puerta pequeña y fue haciendo pasar gente. Adentro, detrás de la puerta, había un salón seco que olía a toallas. El Resguardo lo había contado a él el primero. Al día siguiente todos salieron.</p>
+<p>—¿Por la misma puerta?</p>
+<p>—Por la escuela. La corriente seguía pasando por aquí.</p>
+<p>De la mañana de aquella otra inundación, Isauro recordaba que había dejado un plato boca abajo en el patio para que no se llenara de agua. Era de peltre. Abajo del filo tenía una peladura negra. Eva lo había puesto esa mañana junto al lavadero y le había dejado un pedacito de tortilla a un gato que se metía por la reja. Cuando llegaron los primeros vecinos a pedirle la llave, Isauro se había agachado a voltear el plato. Luego le pasó la llave del portón a un señor y se fue por la otra. Se acordó del plato en el momento en que empezaron a vaciar la calle. Le molestó no saber si lo había puesto en una repisa antes de irse. Pasó mucho tiempo sin decirle a Eva que recordaba bien cómo era, porque él sabía que lo que la niña quería saber era dónde estaba el gato.</p>
+<p>En el patio actual había un plato de café boca abajo. Se acercaba una lagartija por la pared con tanta paciencia que Kik pudo seguirle el movimiento de los codos. Al llegar al borde de la sombra se detuvo. Isauro la vio primero.</p>
+<p>—Se me van a acabar las moscas —dijo.</p>
+<p>La lagartija volvió a subir un poco y levantó una pata. Estuvieron callados hasta que se decidió.</p>
+<p>—¿Y el gato?</p>
+<p>—Tu mamá se lo encontró.</p>
+<p>Kik miró el patio como si su madre hubiera podido salir de una esquina llevando un gato en brazos. Isauro le contó que la vio llegar a la escuela con un suéter grande, excesivo hasta para un adulto. Ella había estado ayudando a poner en la cancha unas tinas que los vecinos usaban para las goteras. Sobre el suéter parecía llevar un atado de trapos. Serían dos gatos o uno y medio. Le preguntaron si necesitaba un sitio para dormir. Contestó que conocía un lugar donde no aventaban piedras. Se fue antes de que alguien le preguntara cómo pensaba llevarlos. Eva llevaba ya toda la noche despierta, esperando que le dijeran si iban a volver. Cuando Isauro fue con ella para contarle lo del suéter, la niña se durmió con la frente encima de sus dos manos. A partir de ahí, cada vez que despertaba le preguntaba alguna otra cosa, y lo del gato quedó para después.</p>
+<p>—Dice que nunca se lo conté —dijo Isauro.</p>
+<p>Kik no supo si eso quería decir que no se lo había contado. Puso el plato de café de pie para que ambos lo vieran. Bajo el plato, escondida junto al borde, había una hormiga grande que todavía no soltaba la parte de una galleta que había encontrado. Isauro apoyó el plato en la pared para dejarle sitio. La hormiga cargó hacia un lado, se detuvo y se fue caminando de espaldas, arrastrando la galleta consigo.</p>
+<p>El patio ya estaba en sombra cuando Isauro terminó de hablar. Se levantó para alcanzar el listón del tendedero. Volvió a sentarse con él enredado en dos dedos.</p>
+<p>—Mi hija puso esto en la reja de la casa vieja para saber dónde nos íbamos a encontrar. Esa reja se fue con todo y casa. Hace un mes oí que alguien me llamaba desde el escalón. Abrí un poco. Ahí adentro estaba el patio. Entero. Hasta vi en qué rama se nos había quedado un papalote.</p>
+<p>Kik conocía a la hija de Isauro. Se llamaba Eva y llamaba a su papá los domingos. Una vez le había mandado un paquete con un suéter verde que Isauro se ponía para contestar el teléfono, incluso en verano.</p>
+<p>—¿Le contó?</p>
+<p>—Dice que ella jamás volvería a esa casa. Cada vez que llovía se tenía que dormir con los zapatos puestos.</p>
+<p>En el patio de enfrente alguien encendió una lámpara. Isauro dejó de enrollarse el listón. Miró su taza y le dio un golpecito con la uña.</p>
+<p>—Le pedí que me guardara el camino al patio. Después subí y quise hacer café. Me quedé parado aquí, afuera, con el agua hervida. Veo la cocina desde el pasillo. Si me acompañas entro. Si voy solo, el cuerpo me da la vuelta en el mismo lugar.</p>
+<p>Kik miró el pasillo. Isauro había extendido una hilera de trapos desde la puerta hasta la estufa, como si esperara que el camino se secara.</p>
+<p>—Yo podría llevarlo todas las veces —dijo Kik.</p>
+<p>—Y yo tendría que esperar a que te despertaras.</p>
+<p>Isauro recogió las dos tazas. Dio un paso hacia el pasillo y se detuvo junto a la primera raya de luz. Kik se puso a su lado. Entraron juntos y se quedaron un rato junto a la estufa, con el agua hirviendo de nuevo.</p>
+<p>—Mi taza de antes tenía una mancha en forma de caballo —dijo Isauro.</p>
+<p>Kik levantó la que le había tocado. Tenía dibujadas dos orejas de conejo, pero la habían reparado con un pegote que le daba al conejo una tercera oreja.</p>
+<p>—Ésta está bastante bien —dijo.</p>
+<p>Isauro se rio y luego dejó de reír de golpe. Volvió a quitarse la chapa del cuello. Esta vez la sostuvo entre los dos.</p>
+<p>—Lo que me pidió fue el camino. Yo pensé que podía escoger cuál.</p>
+<p>Kik bajó la vista hacia el número. Cuando Isauro se guardó la chapa, Kik pudo ver que el listón seguía amarrado a su dedo.</p>
+</section>
+</section><div class="chapter-end">⁂</div></article><article id="cap-6" data-chapter="6" aria-label="6. Dos sellos y medio"><section id="id_6-dos-sellos-y-medio" class="level1">
+<h1>6. Dos sellos y medio</h1>
+<p>La maestra Julia prestó el salón el domingo porque Nela le dijo que necesitaban una mesa firme. A los quince minutos habían dado vuelta a dos pupitres, metido una llave dentro de un zapato y puesto un cartel en el escritorio.</p>
+<p>OFICINA PARA RETIRAR COSAS QUE USTED DEJÓ Y AHORA SÍ QUIERE.</p>
+<p>Debajo, en letra de Beto, decía: INCLUYE PERSONAS QUE NO QUIEREN.</p>
+<p>Julia leyó el cartel. Se sentó en una silla pequeña y esperó.</p>
+<p>—Tiene que hacer fila, maestra —dijo Beto.</p>
+<p>Julia miró el salón vacío.</p>
+<p>—Ya entendí lo del municipio.</p>
+<p>Julia tenía un hijo más grande que los muchachos del salón. El domingo trabajaba unas horas en otro barrio y pasaba por ella al final, cuando su turno coincidía con las cosas que había dejado pendientes en la escuela. Esa mañana le mandó una foto desde el camión. Mostraba un pan amarillo en una bolsa blanca y algo que podía ser su zapato en una esquina. Julia le contestó «bien tostado». Por un momento se quedó con el teléfono en las manos. El panadero acostumbraba echar azúcar encima de ése. Su hijo nunca recordaba quitársela. Ella le iba a decir que le pidiera al panadero una pieza de la otra bandeja. En el salón de enfrente alguien dejó caer una mesa, o eso parecía. Miró por la puerta y descubrió a Beto moviendo el cesto con los pies para hacer un lugar donde dejar su zapato.</p>
+<p>—¿Y el otro? —le preguntó.</p>
+<p>—Ése todavía me sirve.</p>
+<p>A Julia le había pedido la llave Nela, no Beto. En otra visita a la escuela habían metido un columpio bajo el pizarrón para medir si el maestro de sexto cabía en él. Cuando Julia consiguió que lo descolgaran, le dijeron que estaba dejando a un adulto a medio probar. El maestro de sexto, que les había ayudado a subirlo, terminó haciendo un gancho para que pudieran volverlo a armar en el patio. Julia no se oponía a los experimentos. Quería comprobar que esa vez no saldrían por una puerta distinta de la que les había abierto. Al lado del zapato había un timbre que aún no tenían en el simulacro. Lo empujó hacia un extremo para que le cupiera la silla.</p>
+<p>Mara se había colgado la mochila de un tirante. Había traído un lápiz rojo, uno azul y las hojas dobladas del lavadero. Se le asomaba de un extremo el papel con la casa borrada. Vio a Julia mirar la hoja y la guardó de abajo, donde se le podía romper.</p>
+<p>—De este lado hay otra ruta —dijo y señaló el dibujo más limpio.</p>
+<p>Julia la dejó extenderlo sobre la mesa. En la primera versión la escuela salía cuadrada y en la nueva parecía un rectángulo al que le hubieran cortado una esquina. Del patio al canal había una línea nada más. Julia se acercó. Siguió la línea con la uña. Al llegar al cuadro de la panadería, se quedó pensando quién era el hombre que les abría aquella puerta antes de que tuvieran que atravesar el túnel. Tenía una voz que volvía a oír cada vez que se cortaba la luz en el salón. Le dijo que pisara cerca de la pared. Ella, que llevaba los zapatos empapados, se había adelantado un paso. Se desabrochó el de la izquierda y puso el talón en el travesaño de la silla.</p>
+<p>Mara le preguntó si el plano tenía que pasar necesariamente por la panadería. Julia alzó el pie del travesaño y se puso el zapato de nuevo sin recargar peso. Recordaba todos los pasos que dio sin mojarse. A partir de ahí podía haber entrado en cualquier sitio. Había tardado años en saber que salió a la escuela. La vio desde el patio y le pareció otra casa por la luz con que se abrían las ventanas. Mara cambió la orientación de la hoja. Así reconoció Julia la parte de atrás del salón.</p>
+<p>—Dices que lo oyes de acá —dijo.</p>
+<p>Nela le alcanzó el cascabel y, desde la entrada, Beto golpeó el zapato una sola vez con una regla. Julia estuvo a punto de pedirle que lo recogiera. Se lo dejó en el piso cuando oyó otra vez el golpe, ahora desde el borde bajo de la ventana.</p>
+<p>En el fondo del salón, la ventana daba al patio de la escuela. Se veía un respiradero rectangular casi al ras del suelo. Mara había comprobado que allí se oía, muy débil, el último sonido del cascabel. Se lo enseñó a Julia. Julia se quedó escuchando con el antebrazo apoyado en la ventana. Luego les contó que de niña la habían sacado de una inundación por una escotilla detrás del salón de usos múltiples. El respiradero era lo único que seguía visible desde allí.</p>
+<p>—¿Cómo sabe que era ésa? —preguntó Mara.</p>
+<p>Julia se descalzó. Le mostró el empeine. Había una cicatriz recta.</p>
+<p>—La bisagra. Estaba oscuro y llevábamos prisa. Hoy pediría que alguien me alumbrara el piso.</p>
+<p>Nela había traído la ficha envuelta en un pañuelo. Había pedido a Kik que la llevara a la escuela. La probaron primero al sol, junto a la ventana. Retenía la sombra el mismo tiempo. Después repitieron el ensayo al lado del respiradero. Al pasar un frijol sobre la ficha, el frijol cayó en el suelo, pero su sombra quedó fija. Mara puso el zapato encima. Se oyeron dos golpes. Uno en la rejilla. Otro a la altura del pupitre.</p>
+<p>Beto acercó la mano. La retiró enseguida.</p>
+<p>—¿Podemos pedir que vuelva?</p>
+<p>Probó la frase en voz alta. La sombra siguió inmóvil. Nela la pidió con otras palabras. Mara hizo silencio y levantó la ficha del sitio. La sombra regresó al frijol justo cuando sonó el noveno golpe, contra la suela del zapato. Mara lo recogió. Era tibio.</p>
+<p>—Si la ficha se queda boca arriba, el golpe final se va hacia el canal —dijo—. Si la levantamos antes, vuelve para acá.</p>
+<p>Lo repitieron. Funcionó tres veces.</p>
+<p>—A ver si vuelve aunque tapemos el agujero —dijo Beto.</p>
+<p>Mara acercó la mano a la ficha. Iba a decir que faltaba apuntar a qué altura habían dejado el zapato. Beto vio venir los dedos y puso dos tiras de cinta sobre el agujero. Los extremos quedaron pegados al pupitre.</p>
+<p>—Esperen. Ésta la hago yo.</p>
+<p>Sonó el primero. Mara se llevó la cinta con la uña hasta romperla de un lado. Volvió a tirar. El golpe final se fue por el respiradero. La sombra se perdió.</p>
+<p>—Se quedó pegada —dijo Beto.</p>
+<p>—La pegaste tú.</p>
+<p>Mara levantó la ficha y se la dejó a Nela sobre el pañuelo.</p>
+<p>—Voy con Kik por cinta. Tú quédate aquí.</p>
+<p>Beto se quedó con un extremo pegado en la uña. Mientras la despegaba, oyó la puerta del patio y a Mara explicarle algo a Kik que ya habían dicho todos juntos. Le habían dado ganas de salir detrás. Se sentó en la silla desde donde se veía la ventana, para que si volvían no pensaran que había estado nomás dando vueltas. El frijol seguía entero. Nela, que llevaba todo el día diciendo que se lo iba a devolver a Beto, lo dejó en la ventana al ir a guardar la ficha.</p>
+<p>Mientras iban por otro rollo de cinta, Nela se quedó en el salón. Tenía la sensación de haber dejado algo encima de la mesa. El papel y el zapato seguían donde los había visto, de modo que se sentó a raspar lo que se le había pegado en el borde de las uñas. Usó la punta del lápiz de Mara. Sacó una tira bastante larga y la guardó junto al lápiz para que no se le cayera en el pantalón. Al tocarse el bolsillo oyó dentro un pedacito de metal. Metió un dedo en la bolsita. Su hermano no aparecía. A las diez no fue ella la que lo buscó por todo el patio. Esperó junto al tubo, con la rueda al revés. A las diez y veinte se había ido a la escuela con los demás. Se le había quedado en el oído el ruido parecido a una bicicleta bajando por la pendiente de arriba, que acabó siendo agua de manguera.</p>
+<p>Desde la ventana vio a Kik volver por el patio. El rollo de cinta que llevaba en el brazo le quedaba tan grande que podría meter los dos brazos por la mitad. Beto había salido a sostener la puerta cuando los vio batallar con el rollo. Ahora venía por detrás y le decía algo que Kik intentaba repetir. Kik movía la cabeza cada vez que el otro empezaba de nuevo. Nela contó cuatro intentos. Cuando entraron al salón, Beto sólo le dijo «frijol». Ella miró la mesa. Ahí estaba, junto a un error que Mara había apuntado en el papel. Parecía de otro tamaño porque ya no tenía sombra.</p>
+<p>—Tráemelo si ya vas para acá —dijo Beto.</p>
+<p>Nela se levantó. Dio un paso en dirección a la ventana y se encontró junto al bolsillo con la arandela. Beto dijo su nombre, todavía bajito, casi en la misma voz en que le había pedido que se lo cuidara en la mañana. La segunda vez Nela llegó hasta el vidrio. Le despeinó al frijol un pelo de alfombra que se le había quedado encima y se lo llevó en la mano abierta.</p>
+<p>—Ahora sí te lo iba a dar.</p>
+<p>—¿Cuándo?</p>
+<p>—Mientras decía que sí.</p>
+<p>Beto se lo guardó. Nela quiso probar de nuevo. Se metió una mano en la manga y le pidió que se lo diera otra vez. Él vio cómo acercaba la mano y cerró el bolsillo.</p>
+<p>—Hace rato me dijiste que me ibas a devolver el frijol. Te quedaste parada a la mitad. Te vi.</p>
+<p>—¿Y por qué no me dijiste?</p>
+<p>—Creí que era por lo de la cinta.</p>
+<p>Nela miró el frijol que hacía bulto bajo la tela. Había estado en la ventana todo el rato. Podía acordarse de verlo, y también de las ganas que tenía de quedarse en el salón hasta que regresara su hermano. De ir por el frijol, nada. Se le ocurrió decirle a Beto que seguía enojada por la cinta. Se le oía el otro cascabel a Mara, que ya venía por el pasillo. Nela le ofreció la regla para apartar el zapato. Beto la sostuvo por la mitad, mirando a Nela para que volviera a decirle dónde ponía la mano.</p>
+<p>Julia quitó el cartel del escritorio y le dio vuelta. Anotó las tres pruebas que habían funcionado y la que había fallado.</p>
+<p>—Si una persona tiene una ficha de verdad, ¿quién puede quitársela?</p>
+<p>Kik pensó en la chapa de Isauro. Podía estar en su bolsillo antes de que Isauro terminara de parpadear.</p>
+<p>—Podemos preguntarle —dijo.</p>
+<p>Volvieron a casa del viejo. En la panadería ya estaban poniendo costales junto a la entrada. Por la calle bajaba un hilo de agua sucia. Un hombre del municipio había sacado un altavoz y le daba golpecitos con la palma.</p>
+<p>Isauro los recibió con la puerta abierta. Levantó el cordón para que vieran el extremo.</p>
+<p>—La dejé puesta anoche. En la puerta de abajo.</p>
+<p>Mara miró el canal. Beto tenía todavía el frijol en la mano. Se lo guardó en el bolsillo con tanta delicadeza que nadie dijo nada.</p>
+</section><div class="chapter-end">⁂</div></article><article id="cap-7" data-chapter="7" aria-label="7. La lluvia hacia arriba"><section id="id_7-la-lluvia-hacia-arriba" class="level1">
+<h1>7. La lluvia hacia arriba</h1>
+<p>Por la tarde, en la panadería cayó una gota del piso al techo.</p>
+<p>Se quedó arriba, hinchada y temblorosa, hasta que llegó otra y se juntó con ella. El panadero puso una olla en el piso. Se quedó con la olla en las manos cuando vio hacia dónde iban las gotas.</p>
+<p>Kik y Teresa estaban en la fila. Una niña delante de ellos abrazó el cuerpo de su abuela y dijo que la señora tenía fría la mano. La señora quiso contestarle. En vez de eso miró hacia el vidrio de la puerta. En el reflejo ya estaba afuera, al otro lado de la calle. Llevaba la misma bolsa de pan.</p>
+<p>Kik sujetó la puerta. No pesaba como una puerta. Pesaba como si al abrirla estuviera tratando de mover la calle entera.</p>
+<p>En la esquina, el altavoz municipal repitió que todos debían subir a la escuela por las calles altas. Las palabras llegaron a la panadería con la voz del hombre del municipio. El vidrio las devolvió con una voz pequeña.</p>
+<p>—Puedo llevarte.</p>
+<p>La señora dio un paso. Kik puso un pie delante del suyo.</p>
+<p>—¿Quiere ir allá?</p>
+<p>Ella alzó la mano y señaló la escuela. El reflejo hizo el mismo gesto hacia la escalera del lavadero. En ese momento Teresa bajó la cortina de metal, que cubrió el vidrio. Se dio media vuelta y pidió al panadero que abriera por la cocina. Después preguntó a la señora si quería que cargara su bolsa. La señora se la dio.</p>
+<p>Kik salió el último. A la vuelta, la calle de arriba tenía agua normal. Caía desde los aleros, se metía en los tenis y corría en dirección al canal. Había gente sacando a sus perros, gente que empujaba un coche entre cuatro y un señor que, debajo de un paraguas, seguía vendiendo bolsas de hielo.</p>
+<p>—De todos modos se me van a derretir —le dijo a Teresa, como si ella le hubiera preguntado.</p>
+<p>Atravesaron la primera calle alta por la esquina donde se podía cruzar sin bajar del todo al canal. Teresa llevaba una mano debajo del asa de la bolsa de la señora para que no se rompiera. La niña llevaba la otra, con todos los dedos cerrados encima. Entre las tres cruzaron hasta la sombra de un toldo. La señora se paró allí a ver la banqueta de enfrente. De lejos le temblaban los labios, pero al acercarse Kik se dio cuenta de que mascaba un pedazo de pan que le había quedado en la boca desde antes.</p>
+<p>—¿Puedo quedarme aquí? —preguntó.</p>
+<p>Teresa miró hacia arriba. De uno de los patios abiertos caía un chorro ordinario sobre una maceta. Del otro lado, el agua que habían visto quedarse en el vidrio se movía con la gente que iba abajo. Si la señora seguía hacia la escuela por la banqueta de arriba, iba a poder evitarla. Teresa le dijo por dónde. Le enseñó luego lo que alcanzaba a verse de la entrada alta. La señora se quitó del brazo la bolsa de pan y se la dio a la niña. La niña la recibió con las dos manos.</p>
+<p>—Entonces me esperan aquí —dijo Teresa.</p>
+<p>Se volvió y caminó hacia el otro lado, con el cabello pegado a la nuca. Kik la alcanzó. Creyó que quería rescatar el pantalón de la mañana, el que ya había dejado listo. Ella le dijo que en el garage de atrás de su casa, el que no cerraba bien, se guardaba una silla de ruedas. Una vecina la había prestado a un señor que podía caminar de la entrada hasta el baño y nada más. La vecina estaba de vuelta en el barrio. Se la iban a llevar, pero desde la ventana gritó que otra persona la necesitaba más. Teresa no estaba segura de que se entendiera el nombre. Tenía que ir a preguntar.</p>
+<p>Abel los vio desde la cornisa de una tienda. No traía chamarra. Se había quitado el uniforme del trabajo y llevaba la camisa encima de una bolsa, para que no se le mojara el único bolsillo donde le cabía el teléfono. Se acercó hasta que Teresa pudo hablarle sin levantar la voz.</p>
+<p>—Del lado de la pila —dijo ella—. Pasa por enfrente, así no bajas.</p>
+<p>—¿La que tiene la rueda que se cierra sola?</p>
+<p>—Ésa. Seguro se le cayó el pasador. Habrá que trabarlo con algo.</p>
+<p>Él se metió por el lado que ella le mostró. Kik iba detrás y lo alcanzó al llegar a la puerta de la casa. El cajón de las cucharas seguía sin cerrar. Adentro había luz por una ventana que daba al patio. Abel enderezó el cajón, le sacó el mantelito de abajo y puso dos cucharas sobre la mesa. Juntó los mangos para que quedaran a la misma altura. Después escogió la vieja, la que tenía el dibujo de una rosa borrado por el fregadero, y la llevó al garage.</p>
+<p>La silla estaba donde dijo Teresa. El lado donde el freno todavía servía estaba contra la pared. Abel alzó la silla por el asiento y la dejó en el sitio donde abrían la puerta por las mañanas para meter el bote. Kik se quedó ayudando a sostenerla. Al aflojar el lado que no cerraba, Abel se cortó un nudillo. Se lo chupó una vez y siguió empujando el mango de la cuchara para que se trabara en la bisagra cuando llegaran arriba. Kik lo vio doblar una rodilla para acercarse. Desde el vecino de atrás alguien llamó a Abel por el otro apellido. Hacía muchos años que en esa calle lo llamaban por el segundo. Abel alzó una mano sin apartar la vista de la silla. Echada de lado y sostenida así, parecía que se iba a abrir en el aire.</p>
+<p>—Te ayudo a correr con ella —dijo Kik.</p>
+<p>—Llévate la tabla de atrás.</p>
+<p>La tabla que le señalaba Abel se usaba para rescatar una tapa cuando se iba por debajo de la lavadora. Pesaba poco para Kik. La llevó pegada al pecho, cuidando que no le cubriera la cara. En el portón los recibió Teresa. Había encontrado a la mujer a quien iba destinada la silla, en la casa de las dos sillas del lavadero. Habían decidido encontrarse en la esquina del toldo. Abel y Teresa levantaron la silla entre los dos y le pidieron a Kik que se adelantara con la tabla, para ponerla sobre el charco que se había hecho en la entrada de la iglesia.</p>
+<p>La señora de la silla llegó caminando despacio, agarrada a la otra vecina. Todavía se veía la mancha del queso en uno de sus dedos. A la altura de la cornisa, la silla tenía un borde de agua en el asiento. Teresa lo secó con el extremo de la falda y colocó las manos debajo de los agarraderos. Abel hizo probar el freno con el pie de la señora. La bisagra apretó la cuchara y sostuvo. La mujer preguntó de quién era la cuchara. Abel le dijo que suya. Teresa le pegó con el dorso de la mano en la espalda para que dijera de quién era el dibujo de la rosa. Lo acompañó a empujar la silla hasta que sólo faltaba dar vuelta al lado de la iglesia. Allí la mujer quiso terminar la subida del brazo de Teresa y le pidió a Abel que plegara la silla.</p>
+<p>Kik recogió la tabla. Le había quedado el agua moviéndose junta en un costado. Habría podido abrir todos los charcos sin que se viera una gota, y por un rato pensó en qué tan fácil sería subir así a la escuela. Desde abajo le llegó un olor a pan frío. La niña del toldo estaba tratando de cubrir la bolsa con el dobladillo de su vestido. Se acercó para ponerle la tabla encima en lo que cruzaban. La niña se la agarró del extremo para que el agua escurriera hacia afuera. Dejaron a la señora subir la cuadra con la tabla puesta entre los dos. A la entrada de la escuela, el pan seguía tibio de un lado.</p>
+<p>En la escuela, Julia había instalado a los vecinos en las aulas. Olga repartía tazas. Antes de darle la suya a Kik le preguntó si se había acordado de comer. Kik dijo que sí. Ella lo miró con lástima y le dio una galleta.</p>
+<section id="el-segundo-aviso" class="level2">
+<h2>El segundo aviso</h2>
+<p>Antes de que se cortara la luz, Julia había organizado una fila para repartir agua. El problema no era el agua: era que cada adulto tenía una teoría distinta sobre cómo debía hacerse una fila. La señora Olga prefería que pasaran primero los que habían llegado más tarde porque venían cansados. Rogelio quería empezar por la puerta y terminar en la ventana. Beto ofreció numeritos hechos con papel de examen y tuvo que retirarlos cuando una niña pequeña encontró el número once y quiso saber por qué no existía el diez.</p>
+<p>—Se cayó —respondió Beto.</p>
+<p>—Entonces quiero el doce.</p>
+<p>—Es el mismo lugar de la fila.</p>
+<p>—Pues el doce.</p>
+<p>Beto hizo ademán de guardarse todos los números. Nela le quitó el doce antes de que doblara el montón y se lo puso a la niña en la mano.</p>
+<p>—Son míos —dijo Beto.</p>
+<p>—Le acabas de dar ése.</p>
+<p>Beto iba a decir que habrían sabido qué hacer con la fila si lo hubieran dejado acabar. Julia pasó llevando dos jarras y le pidió que sacara una silla de en medio. La silla seguía abierta junto a las tazas. Beto la alzó con los números apretados entre el asiento y el pecho. Le dio coraje que a Kik le quedara fácil sentarse a la altura de la niña y averiguar si de veras quería un número o sólo un lugar. Dejó la silla junto a Olga, en el sitio donde la gente alcanzaba a ver un pasillo antes de ponerse a buscar el siguiente.</p>
+<p>Kik se sentó con ella a cortar números nuevos. Era una tarea tan sencilla que los dos acabaron discutiendo sobre si un número escrito con crayón rojo estaba más cerca de ser una manzana que uno escrito con azul.</p>
+<p>Cerca del salón, Luz ayudaba a su madre a contar cobijas. Tomás había perdido uno de sus zapatos en el barro y no quería que nadie supiera que había tenido que caminar con una bolsa amarrada al pie. Nela guardó una hoja de plástico para él sin decir su nombre. Mara empezó un plano del edificio y señaló las puertas que no debían bloquearse con mesas.</p>
+<p>Un golpe sordo llegó desde debajo del piso. La niña del número doce levantó la cabeza.</p>
+<p>—¿Están reparando la escuela?</p>
+<p>—Eso espero —dijo Julia.</p>
+<p>Otro golpe recorrió las tuberías. Kik notó que el lápiz de Mara rodaba contra la inclinación de la mesa. Extendió la mano para detenerlo, pero ella ya lo había atrapado.</p>
+<p>—No toques nada —le pidió—. Quiero saber si vuelve a pasar.</p>
+<p>La niña del número doce se abrazó las rodillas. Kik pudo haber hecho que dejara de tener miedo. Le pareció una idea horrible apenas la pensó: el miedo no era una mancha que debiera borrar de alguien. Se sentó cerca.</p>
+<p>—¿Sabes un juego? —le preguntó—. Nombramos cinco cosas que todavía están aquí.</p>
+<p>Ella miró alrededor.</p>
+<p>—Mi zapato.</p>
+<p>—Uno.</p>
+<p>—Mi mamá. Tu pelo. La mesa. El número doce.</p>
+<p>—Cinco.</p>
+<p>La niña sostuvo el papel contra el pecho. Cuando el siguiente golpe sacudió el suelo, lo escuchó junto a Kik sin soltarlo.</p>
+<p>Mara llegó con su mapa bajo la blusa. La lluvia había borrado el trazado del drenaje en dos puntos. Abrió el papel sobre una silla y puso un dedo en el lavadero. Allí, dijo, habían empezado a sonar juntas las tres pilas. Desde que el hombre del municipio habló por el altavoz, los reflejos ofrecían una ruta que los vecinos jamás habían pedido.</p>
+<p>—¿Y por qué contestó a lo que dijo el señor? —preguntó Kik.</p>
+<p>Julia dejó un manojo de llaves al lado del mapa. Señaló el rectángulo azul que Mara había dibujado junto al canal.</p>
+<p>—El día de la inundación nos llamaron así. Una voz desde la escalera y otra desde la escuela. Nadie podía oír a todos. Hicimos lo que decía Isauro.</p>
+<p>Kik buscó a Isauro entre las personas que entraban. Su padre estaba en la puerta, cargando una silla de ruedas plegada. El hombre del paraguas había regalado el hielo y ahora ayudaba a sostener la puerta con la espalda.</p>
+<p>⁂</p>
+<p>Nela había salido de casa con su hermano cuando alcanzaron a ver las primeras bolsas que traía el canal. Él iba a buscar la bicicleta de la tía antes de que se mojara por dentro el edificio donde guardaba la harina. Sacó de casa el cuadro de la suya para llevarlo también donde estuviera a salvo. Nela le pidió que lo dejara acostado en el pasillo de arriba. Seguía sin rueda y pesaba el doble al cargarlo mal. Su hermano metió un pie por abajo del cuadro. Desde la puerta le enseñó cómo pensaba sujetarlo. Se le vino encima al tratar de dar el primer paso.</p>
+<p>—Va a quedar solo aquí —dijo él.</p>
+<p>—No le va a salir otra rueda si lo cargas.</p>
+<p>Él se enderezó y se puso un pedazo de plástico encima. Nela le apuntó con un dedo hacia donde empezaba la parte alta de la calle. Desde allí se podía llevar la bicicleta de la tía siguiendo las casas y llegar a la escuela. Le prometió esperarlo en la entrada del salón de usos múltiples. De regreso por su caja de herramientas vio que los reflejos en la pila se movían como si alguien diera vueltas alrededor de ella. Se acercó. Tenía la imagen de la caja en la mano antes de agarrarla. Apartó los dedos y la imagen se quedó debajo del agua. En el patio alto alguien cerró una puerta con fuerza. Su reflejo volvió a tener la mano vacía.</p>
+<p>Isauro estaba en el escalón. Se lo encontró al volverse con la caja. Parecía buscar por dónde apoyar el pie. Una ola del canal tapó el borde alrededor de la escalera cuando él estaba por tocarlo. Nela apoyó su caja en la mesa. Intentó llegar hasta el brazo de Isauro antes que el agua, desde el lado que quedaba cerca de la pared. La corriente le saltó por encima del zapato. Se agachó un poco y le ofreció la mano. Él se agarró del borde de la losa en vez de tomarla. Las manos no le resbalaban, pero los zapatos parecían dos trapos desatados. Se quedó quieto para que dejara de fallarle el tobillo.</p>
+<p>—La llave —dijo.</p>
+<p>Nela se movió para poder ver el escarpe de abajo. No había nada en el agua que pareciera de hierro. En la pechera, por encima del cierre de la chamarra, Isauro llevaba el cordón descolgado. La llave estaba en el cinturón, donde siempre iba. Nela le puso la mano encima para que sintiera el bulto. Él la tomó en su puño y se levantó de lado, tan despacio que Nela se tuvo que agachar otro poco. Cuando la alcanzó del antebrazo, reconoció que la niña también temblaba. Afirmó los dos pies.</p>
+<p>—Me voy contigo si tú me llevas —dijo.</p>
+<p>Nela volvió a mirar la mesa para calcular si podía llegar con la mano libre. La caja estaba cerca del otro borde. En el agua parecía más lejos. Le dolía pensar que si caía al suelo se le iban a salir todas las piezas chicas y no sabría volver a reunirlas. Le dio la espalda. Puso el brazo de Isauro sobre sus hombros para que él pudiera caminar con la otra mano pegada a la pared.</p>
+<p>Entre la primera esquina y la escuela, él le preguntó tres veces si iban en la dirección buena. Nela le contestó de tres maneras distintas. La tercera vez le dijo el nombre de una vecina que estaba sacando a secar unos trapos debajo de un alero, junto a la puerta de arriba. Isauro la conocía. Se detuvo a pedirle que si veía a alguien bajar hacia el lavadero por el otro lado hiciera el favor de llamarlos. La vecina dijo que sí y se metió un extremo del delantal entre el cinturón y el pantalón para poder salir si era necesario. Nela contó cuánto faltaba para llegar al portón. Había menos escalones de los que recordaba si entraban por el lado alto. Isauro puso el pie donde ella le mostró y Nela, que hasta ese momento sólo miraba por dónde pisaban, oyó la respiración de los dos muy cerca.</p>
+<p>⁂</p>
+<p>El viejo llegó al final, agarrado del brazo de Nela. Traía el listón amarillo atado a la muñeca. Miró la escuela, que tenía todas las luces encendidas, y dijo:</p>
+<p>—Yo puedo abrir por abajo. Pero cuando el agua está alta, la palanca de la escuela se traba.</p>
+<p>Nela le acomodó el brazo sobre el hombro. Kik vio que la niña no traía su caja de herramientas. Le preguntó si se la habían quitado.</p>
+<p>—La dejé en el lavadero. Hacía peso.</p>
+<p>Kik dio un paso hacia la salida.</p>
+<p>—Te la traigo.</p>
+<p>Nela le agarró la manga. Todavía tenía a Isauro encima de un hombro.</p>
+<p>—Después. Ayúdame con él.</p>
+<p>Kik volvió. Había pensado que a ella le iba a dar gusto ver la caja seca en el piso. Se puso del otro lado de Isauro. Al tomarle la mano sintió que al viejo le temblaban dos dedos. Dejaron que Nela escogiera dónde sentarlo.</p>
+</section>
+</section><div class="chapter-end">⁂</div></article><article id="cap-8" data-chapter="8" aria-label="8. Una casa que se sabe de memoria"><section id="id_8-una-casa-que-se-sabe-de-memoria" class="level1">
+<h1>8. Una casa que se sabe de memoria</h1>
+<p>Entraron cuatro al salón que daba al respiradero. Afuera seguía lloviendo. Las lámparas hicieron un ruido de moscas y se apagaron.</p>
+<p>En el vidrio apareció un patio con sol.</p>
+<p>Isauro se acercó. Vio el listón amarillo, en la reja. Vio el papalote en la rama. Una corriente de aire movía un trapo tendido sobre el barandal. El trapo tenía, en una esquina, la marca que dejaba el pie de la máquina de coser de su mujer.</p>
+<p>Kik se puso a su lado. Había oído a Isauro contar lo del patio. Le sorprendió lo pequeño que era.</p>
+<p>—¿Dónde está mi hija? —preguntó Isauro.</p>
+<p>Como la ventana se había apagado junto con las luces y después se había iluminado de nuevo, Mara pensó que iba a durar el tiempo de un eco. Contó bajo la respiración. A cuatro el trapo seguía moviéndose. A ocho se quedó quieto. Isauro dijo el nombre de su hija una vez más. Una pelota salió de abajo del tendedero, rodó hasta el borde y se paró justo en el sitio donde se habría caído si el piso terminaba. Esa parte Kik no la podía medir como medía las cosas que veía normalmente. Sentía la ventana con los huesos del dedo. Del lado donde tenía pegada la palma no había ni sol ni pelota, apenas la madera mojada de la escuela.</p>
+<p>Isauro se hizo a un lado y se limpió las manos en los pantalones. Parecía prepararse para levantar a Eva, un gesto que soltó después de verse hacer. Se dio cuenta de que Nela estaba a su lado. Volvió a levantarlas para mostrarle cuánto medía el tiro entre el limonero y la reja. Podía jurar que había sido necesario dar cinco pasos. Del lado de la ventana Kik veía menos espacio. Evitó intentar contar cuántos pies cabían.</p>
+<p>—Me pedía quedarse afuera cuando yo llegaba —dijo Isauro—. Le pasaba el candado por abajo. Si ponía la llave, no la dejaba alcanzar porque le daba cada vuelta con los dientes.</p>
+<p>Nela se lo imaginó de pie en el patio, después de acabar de trabajar, esperando que la niña se decidiera a dejarlo entrar con lo que trajera. Le enseñó al viejo la marca resentida que todavía tenía en la palma, del barrote de la escalera de abajo. Isauro arremangó un puño para que se le secara un poco. Tenía un raspón en el codo. Los dos bajaron la manga al mismo tiempo. Mara dejó de contar.</p>
+<p>—¿En ese patio de dónde salían a la calle? —preguntó.</p>
+<p>Isauro levantó el dedo para señalar a la izquierda. Kik se apartó y lo dejó ver. La pelota volvió al tendedero. Esta vez no rodó, se asomó una parte redonda de abajo de un trapo. Quedaba a la altura de la ventana aunque estaba en el suelo. En el patio que recordaba Isauro, la reja abría hacia afuera y el poste del alumbrado quedaba justo a la medida de la hoja. La tenían que dejar medio abierta si traían un carrito de mandado. Antes de terminar de contarlo, se oyó cómo la reja raspó una piedra del otro lado.</p>
+<p>—Es la misma voz —dijo.</p>
+<p>Hizo un hueco entre la mano y el vidrio para oír mejor. El patio olía apenas a la madera vieja de la ventana. Kik pensó que sería fácil abrir un espacio a esa altura y recuperar por lo menos el ruido de los pasos. Quitó la palma. Qué fuerte habría sido el golpe de una niña al llegar al salón de la escuela, encogida en el puño de un calcetín y sin nadie que supiera adónde pensaba ir.</p>
+<p>Se abrió una puerta del patio. Una niña se sentó en el umbral con los zapatos puestos. Levantó el pie derecho y esperó. Después volvió a levantarlo con el mismo movimiento, sin perder una sola arruga del calcetín.</p>
+<p>Isauro se quitó el listón de la muñeca.</p>
+<p>—De chica hacía eso cuando yo le iba a amarrar las agujetas. Ya ni se acuerda de que lo hacía.</p>
+<p>La niña levantó el pie.</p>
+<p>—Puedo guardar el camino —dijo el Resguardo.</p>
+<p>Esta vez Kik oyó de dónde salía la voz. Venía del marco, de una astilla que vibraba cada vez que el reflejo se movía.</p>
+<p>—¿Dónde lo guardas? —preguntó.</p>
+<p>En la ventana se dibujó el pasillo de la casa actual de Isauro. Apareció una taza encima de la estufa y un trapo en el piso. Kik entendió que el Resguardo guardaba un trayecto entero, con el propósito de quien lo recorría. El viejo se había quedado con el pasillo y había perdido el impulso que lo llevaba a la cocina. Le miró la cara. Isauro estaba apretando el listón hasta que se le habían puesto blancos los nudillos.</p>
+<p>—¿Lo puedes sacar?</p>
+<p>—Puedo llevarte —dijo la voz.</p>
+<p>Mara levantó un pedazo de cartulina y tapó la mitad de la ventana. En la mitad descubierta el patio siguió moviéndose. La voz se quedó en el marco. Nela encajó el borde de la cartulina junto a la astilla.</p>
+<p>—Lo único que te preguntó fue si lo puedes sacar —dijo.</p>
+<p>El patio desapareció. Se vio el reflejo del salón, incluidas las cuatro personas frente al vidrio. Todas las figuras tenían las suelas secas.</p>
+<p>—El primer encargado dio entrada al barrio entero —dijo el Resguardo—. Él sigue dentro de mi lista. Yo guardo el camino de salida para los que aún no han llegado.</p>
+<p>Isauro apoyó la frente en el vidrio.</p>
+<p>—La gente salió, hombre. Salió hace cuarenta años.</p>
+<p>En el reflejo, detrás del viejo, quedaron unas rayas de agua en la pared. Kik reconoció la altura de la cicatriz de Julia con relación al primer escalón. El Resguardo seguía contando como si del otro lado de ese muro nunca hubiera salido nadie.</p>
+<p>—La segunda salida quedó tapada —dijo Mara.</p>
+<p>Puso el mapa contra el vidrio. La raya que había dibujado desde la escuela hacia el canal desaparecía a mitad del tramo. Justo allí estaba la pared nueva. Primero los ecos habían vuelto a tener por dónde pasar, desde que ellos movieron la ficha. Luego Isauro había puesto la chapa del encargado y el Resguardo había oído una llamada como la de antes. Al reunir a todo el barrio, había empezado a recoger caminos. Sin el segundo extremo, todos terminaban allí.</p>
+<p>Mara intentó poner junto al vidrio el plano de la escuela. Nela se lo bajó por una punta. La pared del patio del reflejo quedaba donde Mara había puesto la del salón.</p>
+<p>—Me lo estás doblando.</p>
+<p>—Porque lo tienes de cabeza.</p>
+<p>Mara miró lo que quedaba del canal. A un lado, encima de la raya de la escuela, se le veía el raspón donde había borrado la casa de Tomás. Si doblaba ahí la hoja, todavía alcanzaba a poner de frente la compuerta. Vio el doblez que le había hecho Nela. Quiso estirarlo de vuelta. En el vidrio, las dos escaleras se separaron cuando giró el papel.</p>
+<p>—Así déjamelo —dijo. Le arrimó el lápiz a Nela—. Pon la raya donde la ves tú.</p>
+<p>Nela le sostuvo el borde a la cartulina hasta que el reflejo de la silla pasó detrás de ellas. Kik vio que estaba levantando un poco el pie húmedo, incómodo, buscando la manera de apoyar la suela sin dejar caer la cartulina. Se puso a sostenerla con ella. Nela bajó el pie. Al tocar la losa sonó en el otro lado un ruido de zapato seco. Poco después el marco vibró una vez, y el eco se fue del lado de la escuela.</p>
+<p>—Eso no nos venía pasando cuando sonaba uno —dijo Mara.</p>
+<p>Abrió una línea nueva en el mismo mapa, a partir del borde del marco. Le pidió a Nela y a Kik que retiraran el pedazo de cartulina por turnos. Cuando lo movieron un dedo, la habitación de Isauro quedó a oscuras en una esquina. Un ruido como de cucharita al caer tomó dirección a la compuerta. Cuando lo movieron otro, el golpecito se oyó en la pared exterior del salón. Les llegaba desde la misma junta donde Julia recordaba que asomaba la bisagra. Mara enseñó a Isauro dónde había oído cada golpe. Él todavía miraba la ventana. Le dijo que no había pensado en la posibilidad de que quedara algo en su cocina capaz de volver a sonar.</p>
+<p>Detrás de ellos, en el pasillo, alguien preguntó dónde dejaba las botas de repuesto. Isauro se quitó el sombrero mojado. Debajo se le había pegado el pelo a la frente. A Mara la sorprendió ver cuánto rato tardó el viejo en contestar, sin que el Resguardo le pidiera que se apurara. Al cabo se lo acomodó en el pecho y señaló con la barbilla hacia la puerta del salón. Las botas acabarían en la primera silla por afuera, un lugar que Isauro podía ver si se volvía. Se secó el agua de las cejas en los hombros de la camisa. Por un instante los cuatro miraron hacia el pasillo que acababan de usar. Había allí, cruzada desde la puerta alta al salón de usos múltiples, una raya de agua traída en muchos zapatos. Todavía se podía pasar por el centro sin pisarla.</p>
+<p>Kik tenía la mano en el alféizar. Pensó en atravesar la ventana y recoger todo lo que hubiera detrás. Después miró la cara de Isauro.</p>
+<p>—Si abrimos la otra salida —le preguntó—, ¿qué quiere sacar usted?</p>
+<p>Isauro levantó el listón y lo dobló cuatro veces hasta que le cupo en la palma.</p>
+<p>—Mi camino de aquí —dijo—. Con la cocina fea que tengo ahora.</p>
+<p>La niña de la ventana dejó el pie abajo. Isauro esperó un momento, como si todavía pudiera moverse. Luego se apartó para que Mara pudiera ver bien dónde terminaba la raya.</p>
+</section><div class="chapter-end">⁂</div></article><article id="cap-9" data-chapter="9" aria-label="9. Una palanca para dos"><section id="id_9-una-palanca-para-dos" class="level1">
+<h1>9. Una palanca para dos</h1>
+<p>Julia no tenía intención de dejar que cuatro niños abrieran una escotilla por la que recordaba haber salido arrastrándose.</p>
+<p>—Podemos pedir ayuda —dijo Mara.</p>
+<p>—Eso sí pueden.</p>
+<p>Julia metió los pies en unas botas prestadas y llevó el mapa con el hombre del altavoz, que se llamaba Rogelio y comía galletas de pie para que nadie creyera que se había sentado a descansar. Le explicó por dónde habían salido de niños y le enseñó la cicatriz. Él sacó del bolsillo un plano protegido por una bolsa de supermercado. El túnel entre la escuela y el lavadero acababa, en su plano, en la pared.</p>
+<p>—Por debajo queda un paso de aire —dijo Mara—. Lo probamos con un cascabel.</p>
+<p>Rogelio la miró. Tomó un lápiz y siguió la línea de Mara sobre su plano. Los dos dibujos coincidieron hasta la esquina de la panadería. Después el de Mara siguió. El suyo se cortaba en la pared.</p>
+<p>—¿Tú encontraste esto?</p>
+<p>Mara vio su raya larga y la que había hecho Nela. Una llegaba hasta el sitio donde Beto había oído sonar su primer golpe, muy cerca de la escuela. Era la parte que Rogelio estaba tocando. Mara había querido que un adulto se la mirara así desde que abrió el cuaderno en la barda.</p>
+<p>—Ahí oyó Beto el primero —dijo. Le dio vuelta al dibujo para que Rogelio pudiera ver desde cuál pila había contado.</p>
+<p>El aire del pasillo empezó a enfriarse. Dos portones daban acceso a la escuela. El de arriba salía a una calle ancha con una pendiente suave hacia la iglesia. Por ése entraba la gente casi todos los días. El otro, que alguien había pintado de amarillo, bajaba sólo dos escalones hasta el campo. Con el agua baja, desde ese segundo portón era posible dar una vuelta alrededor de la escuela y llegar por atrás al muro de la panadería. Mara había creído que los escalones bajaban mucho más porque del lado del canal toda esa pared parecía alta. Rogelio encontró en el plano la línea de las gradas. Sobre el dibujo trazó con un dedo la vía más corta por donde sacaría el agua. Acabó con el dedo en la mancha de chocolate que alguien había dejado en la bolsa del plano.</p>
+<p>—Si lo mando por aquí, no necesito tirar la pared —dijo.</p>
+<p>Julia se asomó al patio. Había gente que seguía poniendo cajas junto a la entrada amarilla. Una señora arrastraba una mochila llena por la correa. Detrás de la cancha, al otro lado de la malla, había flores para una ceremonia que debían celebrar el miércoles. Al cuidar que nadie las pisara, la semana anterior habían dejado abierto un camino para que saliera el agua con las lluvias chicas. Rogelio miró en esa dirección. Podía desviar allí toda el agua que entrara en la cancha. Nela preguntó si las flores iban a aguantar. La maestra se puso a hacer la cuenta de todas las que regaban entre el hijo del portero y ella. Si quitaban la malla del lado del surco podían levantar aun las más bajas. Despejar el patio para las personas tenía que ocurrir primero.</p>
+<p>Luz estaba en las gradas de arriba, guardando las mantas en una bolsa. Desde ahí podía ver el portón alto a su izquierda y la salida amarilla a su derecha. Julia le pidió que se acercara a las personas que sacaban bolsas por la parte hundida. Luz dejó una punta de la manta saliendo del cierre para que Tomás supiera cuál faltaba y se fue llamando por sus nombres a algunos conocidos. A un señor que no conocía le dijo que si quería cargar su bolsa hasta el otro portón ella podía acompañarlo. Él venía cargando la mochila desde abajo y tenía dos cordones de distintas lonas atados al asa. Luz le ayudó a ponérsela sobre los hombros. Los vio salir a los dos por el mismo pasillo, él con la mochila y la señora con las llaves del candado. Cuando regresó, Julia le pidió que hiciera aparte los paquetes que faltaban para los conductores que estaban en el patio. Luz se llevó dos cajas a un lugar donde no estorbaran y se sentó un momento en la orilla. A la altura de sus pies, el marcador de la cancha iba cero a cero.</p>
+<p>—Se va a poner feo cuando salga el agua —dijo Tomás.</p>
+<p>Venía con el pie de la bolsa arriba, apoyado en la barandilla. Luz le sacó un nudo a la manta que había dejado. Antes de irse por la puerta alta, Tomás quiso ver si al caerse un arco dejaba de estar cero a cero. Luz le dijo que no le iba a dar tiempo de quedarse a contarlo. Se fueron los dos con una de las cajas. Adentro había cuatro panes que iban a quedar aplastados con lo que pesaban todas las mantas. Tomás se los echó al bolsillo de la chamarra, de dos en dos, y le pidió a Luz que se acordara de que había que darlos al llegar.</p>
+<p>Hicieron salir a la gente por la puerta alta de la escuela. Rogelio envió a dos compañeros a revisar el lado de la escotilla y fue con Julia a ver el desagüe del patio. Desde allí se podía alcanzar la palanca que abriría el paso del canal hacia el campo de juego hundido. El campo tenía un cercado, gradas vacías y una pendiente hacia un segundo desagüe. Rogelio podía mandar el agua hacia allí. La escuela perdería el césped que acababa de sembrar, pero la corriente dejaría de empujar contra la pared vieja.</p>
+<p>—Voy a tener que decirle al director que se le inundó la cancha bajo mi supervisión —dijo Julia.</p>
+<p>—¿Le ponemos «bajo» o «encima»? —preguntó Beto.</p>
+<p>Julia le pidió que ayudara a su madre a subir las mesas del salón de usos múltiples. Beto fue. En el camino levantó del suelo un cajón de plástico y lo puso al revés junto a la última mesa. De regreso vio a Olga usándolo para sentarse. Le dejó también una galleta.</p>
+<p>Beto encontró a su madre en el otro extremo del salón. La mesa que levantaban cabía de canto por la puerta si metían primero la pata del lado de la pared. Su mamá la tomó por el centro. Beto se ofreció para el lado de donde se veía mejor por dónde iban a salir. Le tocaba a él dar la vuelta por la puerta. De entrada chocaron con un borde del pizarrón. La madre se paró y le preguntó si veía del otro lado. Beto movió el pie hacia arriba. Para abajo quedaba una mochila abierta que alguien no había sacado. Tomó aire y corrigió la dirección. Pasaron.</p>
+<p>—Es más fácil que la tuya —dijo la madre.</p>
+<p>Beto se volvió hacia ella, siempre con las manos puestas en la tabla.</p>
+<p>—La tengo que dejar secar cuando se acabe la lluvia.</p>
+<p>—Tu tía me dijo.</p>
+<p>La madre puso su extremo de la mesa sobre otra. Beto no soltó el suyo hasta que ella lo miró. Después se acercó al marco de la puerta. Llevaba las manos manchadas con la tinta del cartel. Se le había borrado una línea de la palma. Antes de regresar a buscar a una persona que quisiera mover las sillas le preguntó a su madre dónde pensaba llevar la mesa cuando se secara.</p>
+<p>—Al patio.</p>
+<p>—Si quieres, la dejamos del lado de donde no pasa el agua.</p>
+<p>—Ahí quiero volver a cenar —dijo ella—. Luego vemos cuánto nos toca cargarla para lavar abajo.</p>
+<p>Beto se acomodó la camisa. Sintió ganas de declarar que él se iba a encargar de la mitad del patio, incluyendo el lado mojado. Se dio cuenta de que tendría que preguntarle cuándo lo quería lavar y qué día planeaba poner la mesa afuera. La escuela se movió con un golpe que ambos sintieron en los pies. La madre alcanzó el otro borde de la mesa y comprobó que seguía apoyada. Beto miró el pupitre donde había dejado su tazón al volver del lavadero. Se quedó un momento viendo que la pata más corta de la mesa de su casa había dejado una raya en una de sus rodillas. Se mojó un dedo en la manga y fue hasta la puerta, tratando de borrarla mientras caminaba.</p>
+<p>Nela había ido por sus herramientas. Volvió con un martillo que le había prestado el panadero. Su caja seguía en el lavadero, pero el agua había llegado a la mesa, y debajo de la mesa estaban las manos de una criatura de cabeza oscura que sostenía las patas de madera para que la corriente no la arrastrara.</p>
+<p>—¿Lo viste? —preguntó Kik.</p>
+<p>—Vi tres cuernos. El tercero me hizo pensar que a lo mejor los otros dos también eran de verdad.</p>
+<p>Kik le preguntó si había sentido miedo.</p>
+<p>—Sí —dijo Nela—. Le pedí que, si veía mi caja, la pusiera encima.</p>
+<p>En el patio de la escuela Rogelio levantó el seguro de la palanca. Nela le mostró que uno de los pernos se movía con cada golpe de agua. Rogelio bajó el seguro. Le pasó a Nela su linterna y un desarmador largo para hacer de cuña mientras sujetaba el perno. Ella se quedó arriba, al alcance de su mano. Julia le alumbró los pies hasta que encontró dónde afirmarlos. Del otro lado de la pared, dos trabajadores esperaban a que bajara la presión para despejar la escotilla.</p>
+<p>Para que Nela pudiera ver el perno, Rogelio le enseñó a ponerse a un lado de la palanca. De frente habría tenido que meter la cabeza en el sitio al que saltaba cada vez que empujaba el agua. Nela inclinó la linterna hacia un charco que se formaba en la base. Desde allí el brillo subía hasta el metal y los dos podían verlo. El perno tenía una raya redonda en la mitad. Cuando Rogelio lo movió para probar cuánto aguantaría, la raya desapareció debajo del marco y luego se volvió a ver, pero más arriba. Nela levantó el desarmador para que Rogelio viera hasta dónde podía meterlo. Julia, que sostenía otra lámpara desde arriba, le preguntó dónde necesitaba que alumbrara. Nela le pidió que se la dejara sobre la pared, a la altura donde se veía la escalera. Desde ese sitio, al aguantar un poco la respiración, se podía ver cómo se iba la corriente por abajo del pestillo, en un chorro delgado.</p>
+<p>—Si aparto las manos, lo sabes por el ruido —dijo Rogelio.</p>
+<p>Nela lo oyó soltar la primera y luego la otra. La palanca dio un solo golpe. Las dos luces se movieron. El hombre levantó la palma para que esperaran, tomó el desarmador de nuevo y lo apoyó un poco más cerca del eje. Hizo dos pruebas antes de volver a tomar la palanca. Nela vio que los dedos se le cerraban despacio alrededor del mango. Por un rato, aunque estuviera junto al hombre, pensó en su hermano. Debía haber llegado tarde a algún lugar donde podía esperar a que ella lo viera. Al asomarse del otro lado de la pared no encontró la bicicleta de la tía. Sólo estaba la niña del número doce, con un plástico azul sobre los hombros. Nela le hizo una seña en lugar de llamarla. La niña le devolvió dos dedos levantados. La escuela tenía un lugar para guardarse de pie si se estaba a la espera de las mantas. Cuando Nela se volvió de nuevo hacia la palanca, ya habían puesto una silla bajo el techo para que la niña pudiera sentarse.</p>
+<p>La linterna le calentaba el pulgar. Rogelio quiso ver si podía mantener alineado el perno sin cuña. Le pidió a Nela que lo mirara por el reflejo, para que le avisara si se movía. Ella trazó con el desarmador una raya en el cemento mojado, delgada, a la altura del anillo de metal. Comprobaron que el anillo se desalineaba a medida que aumentaba el ruido del canal. Desde el muro de atrás preguntaron por la señal de empezar. Rogelio levantó el seguro un poco más. La raya se llenó de agua.</p>
+<p>Kik se acercó al borde del patio. Desde allí veía el canal, las ventanas que miraban hacia él y el lavadero, al que la lluvia le había borrado las juntas. Podía levantar la pared. Ya lo había calculado. La pared saldría entera. Con ella subirían los cimientos de la panadería, y la corriente encontraría el camino a la escuela antes que ellos.</p>
+<p>Miró a Nela con la linterna en alto. Ella levantó un dedo. Rogelio necesitaba un momento más.</p>
+<p>Kik se quedó esperando su señal.</p>
+</section><div class="chapter-end">⁂</div></article><article id="cap-10" data-chapter="10" aria-label="10. Con derecho a volver"><section id="id_10-con-derecho-a-volver" class="level1">
+<h1>10. Con derecho a volver</h1>
+<p>En el salón vacío, Beto había vuelto a poner el tazón de cobro sobre el escritorio. Lo había recogido del suelo al salir del lavadero. Adentro quedaba un frijol. Detrás se sentó Isauro.</p>
+<p>—Usted es la oficina —dijo Beto.</p>
+<p>—Ya fui la oficina. Mire cómo salió.</p>
+<p>Beto se sentó enfrente. Entre ambos había dejado el cuaderno abierto por la hoja del depósito. El agua le había hecho a la palabra una barriga azul.</p>
+<p>Habían pensado que bastaría con arrancar la chapa de la puerta antes del último golpe. Eso recuperaría el camino de Isauro y dejaría que el agua siguiera por su curso. Pero el Resguardo había dicho que toda la gente estaba en la lista. Si sacaban una sola ficha y se iban, los demás caminos quedarían atrás. Kik había propuesto sacar todos. Después Mara le había preguntado si sabía cómo llevarle a alguien un encargo que esa persona todavía no quería contar.</p>
+<p>Beto pasó la hoja. Debajo del depósito se veía el borde de la que le había dado a Olga, con un pedacito de renglón azul. Si se la volvía a encontrar, iba a saber dónde había estado aunque ella no se la enseñara. Se quedó un rato pasando la uña por el borde.</p>
+<p>—Se puede hacer que cada quien se lleve el suyo.</p>
+<p>—A oscuras, la gente se pierde —dijo Isauro.</p>
+<p>—Usted salió por la escuela.</p>
+<p>—Porque del otro lado me llamaban.</p>
+<p>Beto levantó la cabeza. Se guardó el frijol y salió a buscar a Mara. En la puerta se volvió.</p>
+<p>—¿Le puedo pedir a usted que llame a la gente?</p>
+<p>—¿Con el altavoz?</p>
+<p>—Así empezó el lío. Mejor que digan ellos cómo quieren que les contesten.</p>
+<p>En el corredor se habían pegado a la pared cuatro personas para dejar sitio a los que venían con herramientas. Beto pasó junto a ellas con su cuaderno. Se detuvo al ver un brazo metido en una manga que todavía goteaba a pesar de la luz del techo. Era la señora a la que Teresa había sacado por la cocina de la panadería. A Beto sólo le constaba haberla visto cruzar el lavadero en otro tiempo, cuando iba temprano a buscar agua para las plantas. Ahora tenía el puño tan cerrado sobre la otra mano que le bailaba un anillo en el dedo chico. La niña que venía con ella había tomado un pedazo de papel del mostrador para secarla. Al volverlo a abrir después, se vio que tenía un número escrito. La niña lo dobló y lo puso detrás de la bolsa de pan.</p>
+<p>—Yo pensé que venía por agua —dijo la señora.</p>
+<p>La niña miró a Beto. En la fila había aprendido a mirar a la gente un poco de lado, para que no le preguntaran a cuál de todos esperaban. Beto abrió la boca y se le ocurrió explicarle a la señora que en realidad venía de la panadería. Ella también conocía la panadería. Tenía puesto sobre las rodillas el pan que acababa de comprar. Hacía rato que le preocupaba dónde había ido a buscar el agua. Beto apoyó el cuaderno en un pupitre. Dejó la hoja cerrada sobre la que llevaba debajo del dedo.</p>
+<p>—Cuando tenga ganas de irse, ¿sabe por dónde sale?</p>
+<p>—Por la puerta de la silla —dijo la niña.</p>
+<p>La señora volvió la cara. Habían visto una silla al llegar. Desde donde estaban había una cortina y luego una silla a la que habían puesto, en lugar de cojín, una chamarra doblada. La señora pidió que le dijeran dónde iba a estar su nieta al asomarse. La niña la llevó a la puerta del pasillo y le mostró un lugar donde cabía sentada en el suelo. Beto miró si tenía que ofrecer otra silla. A ese lado la luz alcanzaba justo para doblar un papel.</p>
+<p>—Aquí —dijo la niña, y metió los pies debajo de la cortina.</p>
+<p>La señora se acomodó el anillo. Beto tenía la hoja al alcance del pulgar. De golpe se le ocurrieron cuatro cosas que podía anotar sin equivocarse. Abajo, por ejemplo, escribiría el sitio donde iba a esperar la niña. No tuvo ganas de anotarlo. Señaló con un dedo la silla que habían visto al pasar y dijo que podían tener ésa también, si la querían. La niña le hizo una seña con toda la mano para agradecerle lo de la silla.</p>
+<p>Beto volvió al salón donde Mara tenía el mapa. Cerca del pizarrón vio un pedazo de cartón duro que habían dejado en el piso. Lo alzó para que no lo pisaran. Tenía dibujado un doce muy claro en la cara buena. Buscó a la niña para preguntarle si era el que había perdido. Se enseñaron el mismo número, escrito en dos tamaños. La niña se rió. Beto le pidió prestado el que encontró junto al pizarrón. Dibujó atrás una silla con los pies juntos. Tenía pocos colores. Hizo de la propia sombra de la silla una raya gruesa para que el papel se pudiera girar y explicar, de un lado y del otro, hacia dónde quedaba el asiento.</p>
+<p>Mara oyó la idea con el lápiz puesto encima del número nueve.</p>
+<p>—Si se acerca tanta gente, nos van a tapar el respiradero.</p>
+<p>—Nada más de uno en uno —dijo Beto. Le puso el cartón de la silla enfrente.</p>
+<p>Mara lo movió a un lado. Pensaba pedirle a Olga que se quedara frente a la cortina, donde se la pudiera ver desde la puerta. Beto arrimó una silla a la otra cara del mapa. Se sentó y levantó él mismo el cartón. Dijo desde atrás que Olga podía leer su papel sin que se lo leyera nadie encima. De donde estaba Mara, en efecto, se veía sólo un borde de la silla. Se acercó a mirar. Beto se guardó la mano como si en ella tuviera de veras algo escrito.</p>
+<p>—¿Ya se va a quedar todo el mundo viendo?</p>
+<p>Mara se alejó hasta donde estaba su silla. Fue por la ficha de prueba y se la dejó a Beto en el suelo. Él puso el frijol sobre la ficha y se tapó la vista con el mapa. Cuando se oyó el primer golpe, levantó la ficha. El golpe final dio de regreso en el pupitre.</p>
+<p>—Ésta salió —dijo Mara.</p>
+<p>Había quedado una cinta pegada bajo el borde del pupitre desde la última prueba. Beto arrancó un extremo y se lo enseñó. Mara lo tiró al cesto. Volvió a poner en medio el cartón de la silla, para que él le indicara en el mapa por dónde la podía ver Olga.</p>
+<p>—Puedo marcar el ritmo desde el respiradero —dijo Mara—. En cuanto quiten la chapa, si la otra salida está abierta, cada quien podrá seguir lo que dejó, como cuando dieron la vuelta para salir por la escuela. Si el último golpe vuelve del otro lado, vamos a saber que funcionó.</p>
+<p>Beto encontró a Olga en el pasillo. Le preguntó si quería esperar junto a la escotilla. Ella sacó el papel del delantal, todavía doblado, y él le enseñó dónde había dibujado la silla. Julia se quedó con los vecinos. Les dijo que podían ir hasta la cortina cuando sonara el cascabel, o quedarse donde estaban.</p>
+<p>⁂</p>
+<p>Mara estaba tratando de sacar el agua de la libreta sin mojar más el dibujo. La puso bajo un pupitre y acercó dos hojas secas a los bordes. El papel de abajo se le pegó al de arriba. Los fue separando con la uña, adelante y atrás, de modo que cuando Kik le preguntó si necesitaba ayuda, casi no hizo ruido al volver la cabeza.</p>
+<p>—Sopla de aquel lado.</p>
+<p>Él sopló desde demasiado cerca. El papel se levantó todo, le tocó la nariz y cayó de revés. Mara le alzó una punta para que cada quien tuviera una. Dejaron la hoja en el medio. Se veían los huecos más claros donde la goma le había comido papel a la casa de Tomás. Kik le enseñó uno con el dedo. La hoja aún tenía la forma de una banqueta que se podía caminar de espaldas. Mara se negó a volver a dibujarla aunque le saliera bien. Buscó en otro sitio la línea que iba a usar desde el respiradero.</p>
+<p>En la sombra de una silla vio algo redondo. Era el frijol de Beto. Al sacárselo para la prueba, él se había distraído y nadie lo recogió. Kik lo comparó con la marca redonda que había dejado una gota al secarse sobre la losa. Le gustaba la diferencia de colores. El frijol podía colocarse al lado del círculo sin taparlo. Quiso ver cómo se movería el agua en el ejercicio que pensaba mostrarle a Mara.</p>
+<p>Kik miró el suelo mojado. Hizo rodar el frijol con un dedo. Le acercó la mano. El frijol se quedó quieto en medio del charco, pero el agua siguió por los dos lados. Mara se agachó. Entre el frijol y el agua había un hilo de claridad, muy fino. Cuando Kik retiró la mano, se cerró.</p>
+<p>—Eso hago conmigo —dijo él.</p>
+<p>Mara levantó la vista. Kik se tapó la mano con la manga.</p>
+<p>—Así sigo teniendo nueve. Me quedo donde estoy. Lo demás pasa.</p>
+<p>Mara volvió a mirar el charco. Le tocó la manga, apenas.</p>
+<p>—¿Y ahorita quieres que te pregunte algo?</p>
+<p>—Ahorita quiero que me digas cuándo viene el golpe nueve.</p>
+<p>Mara recogió el frijol.</p>
+<p>—¿Entonces por qué me dijiste lo otro?</p>
+<p>Kik se tapó también el pulgar con la manga. Tenía ganas de que Mara le preguntara algo y miedo de que fuera eso mismo.</p>
+<p>—Porque ya te estabas yendo —dijo.</p>
+<p>Mara levantó el papel que se había puesto a secar. Debajo había dejado un sitio para la mano de Kik. A él se le deshizo el puño en la manga. Le ayudó a sujetar la hoja mientras ella volvía a buscar el número que necesitaban.</p>
+<p>Kik se quedó esperando que ella mirara los agujeros. Quería saber qué había creído Mara de lo que le dijo. Se le ocurría que después de aquello lo iba a mirar por un tiempo para comprobar si cada día hacía lo mismo. La niña sacó un papel con los números del golpeteo, escribió «escuela» junto al nueve y encontró que se le había borrado el ocho. Dejó el lugar sin escribir. Le pasó la hoja a Kik, vio que él no la tomaba, y él levantó la mano demasiado tarde.</p>
+<p>—El jueves me quedé con ganas de jugar otro rato con Luz —dijo ella.</p>
+<p>Kik pensó que podía haber sido antes del gol de Tomás, cuando todavía creían que iban a tener toda la cancha para ellos. A Mara se le había olvidado de qué lado de la cancha estaba cuando entró. No le molestaba perder esa parte. A Kik le hizo gracia que primero hubiera pensado en el gol de su propio equipo, de tan feo que había sido el tiro. Se lo dijo. Mara se rió un poco y volvió a mirar la hoja. La puso bajo un libro de pizarrón que no se cerraba bien. Volvió a sacar el frijol de adentro del puño.</p>
+<p>—A Beto se lo doy después —dijo.</p>
+<p>Kik le enseñó la manga. En la punta había una gota que no terminaba de caer. Le dio con la uña y la gota cayó donde tenía que caer. Mara esperó a que él terminara de limpiarse los dedos y le entregó el papel. Él se lo iba a llevar doblado en la bolsa, para poder ver en qué momento esperaba la señal de ella.</p>
+<p>Isauro salió al pasillo. Dijo que bajaría por su ficha. Julia lo acompañaría hasta el descanso de la escalera. En el patio, Rogelio probó la palanca y esta vez se movió con toda la mano. Una raya oscura de agua se abrió hacia el campo. Se oyeron gritos del lado de la escotilla. Los trabajadores habían encontrado el marco viejo. Les faltaba quitar el relleno que lo cegaba.</p>
+<p>Kik se fue al lavadero. Allí quedaba una mesa y, debajo de ella, una sombra lo bastante profunda para los dos.</p>
+</section><div class="chapter-end">⁂</div></article><article id="cap-11" data-chapter="11" aria-label="11. El noveno golpe"><section id="id_11-el-noveno-golpe" class="level1">
+<h1>11. El noveno golpe</h1>
+<p>Kik encontró a El con una pezuña sobre la caja de herramientas de Nela. La había puesto encima de la mesa y ahora impedía que se le fuera al agua. Debajo, la sombra subía por las patas de madera como tinta.</p>
+<p>—Necesito un lugar donde puedan estar sin que los vean —dijo Kik.</p>
+<p>—¿Quiénes?</p>
+<p>—Los que vengan a buscar su camino.</p>
+<p>—Tráelos por la escuela. Desde este lado los oye todo el barrio.</p>
+<p>El espacio de debajo de la mesa tenía el ancho de una persona acostada si uno contaba sólo hasta la primera pata. Kik quería saber si podía caber Olga sin rozar la cortina. Le pasó un pedacito de papel a El. Era el papel de Mara. Junto al nueve, la palabra «escuela» se había corrido un poco con el agua. Entre ambas cosas, todavía se leía lo que ella necesitaba saber. El miró el papel, levantó la cabeza y dejó que la oscuridad avanzara hasta el sitio donde Kik había puesto la mano. Se oyó una silla contra el piso al fondo. Luego se oyó otra.</p>
+<p>—Por atrás pueden salir donde está seco —dijo El—. Si alguno prefiere hablar, lo oigo yo. Las cosas que guarde se quedan por este lado de la puerta hasta que las pida.</p>
+<p>Le devolvió el papel con una esquina más seca de lo que estaba antes. Kik se tocó la punta de los dedos. Desde allí había sentido que la distancia entre escuela y lavadero le cabía sobre las uñas. El retiró despacio una pezuña de la caja. La puso al lado para cubrirla porque al techo le acababa de llegar una gota por el lado bueno de la mesa. No se podían mantener cosas secas en todas partes.</p>
+<p>—A ti te alcanzo desde aquí si me avisas —dijo Kik.</p>
+<p>El inclinó la cabeza. Lo iba a acompañar desde abajo del salón. Desde la mesa podía ver un extremo, pero sólo de la escuela alcanzaba a oír la respiración de las personas que esperaban. Pasó una mano junto a la sombra de Kik, sin tocarla. Se le había roto el papel justo donde faltaba un número. Kik hizo terminar la punta entre el ocho en blanco y el nueve y guardó cada pedazo en una bolsa distinta.</p>
+<p>El se inclinó y rozó con un cuerno el fondo de la mesa. En el agua apareció la forma de una puerta abierta hacia adentro.</p>
+<p>—Por ahí te oiré —dijo.</p>
+<p>Kik llevó la caja a un peldaño seco, fuera del alcance de la corriente. En la escalera, Julia alumbraba los pies de Isauro. El viejo se había detenido en el descanso, con la llave en alto y el listón amarillo mojado, atado a la muñeca. Kik pasó a su lado y bajó el último tramo. El agua le llegó hasta las rodillas. Del otro lado de la puerta cuadrada olía a toallas limpias. En una ranura a la altura del pecho estaba la chapa con el número uno.</p>
+<p>Julia bajó a verificar que Isauro seguía a una distancia que alcanzara su brazo. La linterna le mostró los zapatos del viejo, uno más oscuro por abajo. Isauro tenía en la punta de la lengua el nombre de su hija. Le pidió a Julia que llamara al salón, aunque fuera con el pie sobre la baranda. Julia alzó la linterna hacia el pedacito de escuela que se veía por encima de la escalera. Del otro lado se encendió una luz más baja. Rogelio y Nela estaban junto a la palanca. Julia la movió hacia abajo. Nela les devolvió lo mismo. Isauro puso la llave con el aro entre el índice y el pulgar, como si así le quedara más mano para sostenerse. Kik se acomodó entre ellos y la puerta, con una rodilla contra un soporte de hierro. El agua dejaba ver un tramo de la cerradura y le sacaba, cada vez que pasaba, un olor fuerte de metal.</p>
+<p>Junto al respiradero, Beto alcanzó a ver la luz de Nela debajo de la de Julia. Apoyó el cartel en una silla, donde Olga iba a poder identificarla si se movían las otras dos. Mara le había pedido que se quedara al lado del marco de la escotilla, detrás de los trabajadores. Ellos se habían hecho a un lado para dejar volverse a la que tuviera que salir. Una mujer de la otra fila los llamó para pedir uno de los focos. Beto no tenía otro. Le acercó la linterna que llevaba antes de leer el cartel. La mujer le devolvió una vela. Él la dejó en el suelo donde podía marcar el final de la pared. Para decirle a Mara que estaban listos, buscó con los ojos dónde quedaba la ventana. Ella estaba de espaldas al vidrio. Él levantó el cartel; el lápiz del dibujo se vio entero de la silla hasta la grieta. Mara tenía el cascabel entre los dedos y el frijol de Beto en el puño. Lo dejó en el piso donde iba a poder devolverlo al terminar.</p>
+<p>En la escuela, Mara dio un golpe con el cascabel contra el respiradero.</p>
+<p>La puerta contestó.</p>
+<p>Un golpe. Después el agua dio en la escalera. Mara vio temblar el agua en el marco, justo donde debía oír el tercero. Desde atrás, Beto le mostró tres dedos. Los tenía a la altura del oído, igual que cuando Mara había subido a la barda a buscar el eco. Mara bajó la mano que ya iba a levantar.</p>
+<p>En la ranura brilló el canto de la chapa. A Kik le pareció ver un pedazo de patio. Isauro descendió un escalón y la imagen se hizo más clara. En la rama del limonero se agitaba el papel del papalote.</p>
+<p>Llegó el cuarto golpe.</p>
+<p>Del lado de la escuela se oyó caer algo enorme. Habían abierto la salida vieja. Por un instante se dibujaron dos huecos claros en la puerta. En el primero estaba el patio. En el segundo, Beto sostenía un cartel torcido que decía SALIDA. Había dibujado una silla junto a la palabra. Detrás estaba Olga, con su papel doblado. Se adelantó. La imagen de Beto se hizo borrosa.</p>
+<p>Entonces cedió el seguro de la palanca.</p>
+<p>Desde el patio llegó la voz de Nela. Gritaba que la palanca se había soltado. La corriente abandonó la cancha y volvió de golpe al pie de la escuela. La puerta empezó a cerrarse por el lado de Beto. A Kik el agua le llegó a la cintura. La tabla del peldaño se levantó y se partió contra el hierro. Isauro perdió un pie. Julia se agarró a la baranda y lo sostuvo por la camisa.</p>
+<p>Quinto golpe.</p>
+<p>Kik buscó con la mano el borde de la puerta. Podía fijar toda la calle, junto con quienes estaban en ella. Sabía cuánto tardarían todos en volver a respirar cuando la soltara. Pensó en la mano de Isauro, que todavía no alcanzaba la chapa.</p>
+<p>—Sólo el agua —dijo en voz baja.</p>
+<p>Tocó la corriente con un dedo.</p>
+<p>La vio venir desde el cerro, desde los techos, desde las barrancas. Sintió llegar un río que no alcanzaba a ver desde el peldaño. Lo sostuvo por el borde de cada gota. El canal quedó en pie entre las casas. Dentro de él había ramas, una pelota, miles de pedacitos de vidrio que apuntaban todos en una dirección. Por un agujero en la nube entró el sol y se deshizo en ellos. En las calles altas, donde todavía caía la lluvia, quedó dibujado el contorno entero de la corriente. En el patio de la escuela seguía lloviendo. Una gota oscureció la punta del zapato de Nela. Kik la sintió pesar lo mismo que cada una de las que estaba sosteniendo. Habría podido sostener también la palanca desde donde estaba. Buscó la linterna por entre las ramas quietas. Nela la tenía vuelta hacia los dedos de Rogelio y estaba haciendo señas con la mano que le quedaba libre, para que los de atrás vieran qué parte podían mover.</p>
+<p>En el hueco que había dejado el agua, Isauro apoyó el pie. Julia pudo soltarle la camisa y empujarlo hacia arriba, hasta la chapa.</p>
+<p>Sexto golpe.</p>
+<p>Rogelio gritó desde el patio que se le había ido el pasador. Nela le tendió el desarmador largo que él le había prestado. Tuvo que acostarse boca abajo para alcanzarlo. Rogelio lo usó para inmovilizar la palanca mientras uno de sus compañeros buscaba la pieza caída. Nela mantuvo la luz en sus manos, aunque temblaba tanto que él le pidió que respirara.</p>
+<p>Séptimo.</p>
+<p>Isauro alargó la mano hacia la chapa. En el patio la niña levantó un pie. Tuvo las agujetas desatadas durante cuarenta años.</p>
+<p>—Voy a llamarla cuando suba —dijo Isauro.</p>
+<p>Sacó la chapa de la ranura.</p>
+<p>Octavo.</p>
+<p>El abrió desde la escuela una sombra del tamaño de una habitación. Kik la vio ocupar el segundo hueco de la puerta. Beto giró su cartel para que la silla dibujada mirara hacia allá. Quedó de espaldas a casi todo el salón. De donde estaban los demás se veía un doce escrito al revés y dos dedos suyos, blancos en el borde del cartón. Olga lo vio desde el lado que necesitaba. Al fondo, donde nadie podía ver lo que había escrito, desdobló su papel.</p>
+<p>Kik oyó el último golpe. Venía de la escuela hacia él.</p>
+<p>Del otro lado de la puerta, la niña bajó el pie. El patio entero se apagó. Isauro tenía en la mano su chapa y una mancha tibia en el pulgar.</p>
+<p>Una semilla de vidrio se había detenido junto a la yema de Kik. Detrás tenía el reflejo de una muchacha que traía cubierto el cabello, enfrente la sombra de alguien que corría por la calle alta. Al sostenerla sintió cuántas superficies atravesaría el agua cuando volviera a moverse. Vio el zapato despegado de su pie y se le ocurrió atraerlo con la otra mano. Se quedó mirando el canal que bajaba de atrás de las casas. A partir de la vuelta había dos líneas. Una estaba abierta hacia las gradas. La otra se estrechaba donde el agua pasaba por debajo del muro de la escuela. Las tablas se movían en el canal seco y Nela tenía todavía la linterna a media altura. El dedo de Kik tembló mientras ella buscaba dónde alumbrar los pies de Rogelio. Esperó al grito.</p>
+<p>Arriba, Rogelio gritó «¡ya!». Nela levantó la linterna. Kik soltó el río.</p>
+<p>El agua pasó de largo, se desparramó sobre la cancha y derribó los dos arcos. Por la puerta pequeña salió el olor a toalla limpia. Isauro miró a Kik, que estaba sentado en el peldaño con un calcetín en la mano.</p>
+<p>—¿Y el zapato?</p>
+<p>Kik miró hacia la cancha. Algo blanco flotaba junto al arco del fondo.</p>
+<p>—Se metió un gol solo.</p>
+</section><div class="chapter-end">⁂</div></article><article id="cap-12" data-chapter="12" aria-label="12. Sillas en la penumbra"><section id="id_12-sillas-en-la-penumbra" class="level1">
+<h1>12. Sillas en la penumbra</h1>
+<p>Por la salida de la escuela fueron llegando los vecinos de uno en uno. Julia había echado una cortina delante de la escotilla. Detrás, la sombra de El tenía tres sillas y una salida hacia el patio alto. Desde el salón sólo se veía la cortina. Nadie tenía que dar su nombre.</p>
+<p>A Olga le había tocado una silla que parecía de su patio. Cuando puso los zapatos cerca de las patas, se le hizo más probable que fuera una de la escuela. El asiento se hundía del lado derecho. Ella acostumbraba meterle una tabla a la de su casa porque solía coser sentada y la aguja se le salía hacia ese lado. En el cuarto que no daba a ninguna ventana, había espacio para estirar lo que quisiera hasta la otra silla. Se acomodó todo el peso del lado izquierdo y sacó del delantal la hoja doblada. Lo que había escrito no se le había borrado. Lo leyó hasta abajo. Volvió a la primera línea cuando oyó que alguien daba un paso del otro lado de la cortina.</p>
+<p>—¿Así está bien? —preguntó.</p>
+<p>Desde una esquina llegó el ruido de alguien que cambiaba la mano de sitio en el suelo. En la oscuridad, una de las patas de la silla se levantó un poquito, sostenida por una mano de dedos anchos. El la apoyó de nuevo con un cuidado que Olga sintió primero en una rodilla y luego en la otra. Ella no pudo verle la cara.</p>
+<p>—¿Cuánto se puede estar aquí? —dijo Olga.</p>
+<p>—Así está bien —dijo él.</p>
+<p>Siguió sentada unos segundos. Quería saber si se había acordado del pan antes o después de escuchar al hombre del municipio. Se acordó de unas migas en la bolsa y de la cara de Nela cuando se las enseñó. De lo que había hecho al levantarse en la mañana se acordaba sin esfuerzo. Había dejado la taza a medio lavar y abierto la puerta sin apagarse la luz del patio. De lo que quería hacer antes de descolgar el pan se había olvidado. Se le acercó el ruido de las suelas de la niña que estaba esperando en el pasillo. Olga volvió a leer lo que escribió. Tenía la uña del índice sobre la parte que le interesaba. Al dar el cascabel su siguiente sonido, el índice se le movió hasta el fin del papel. Le hizo gracia que con todo lo ocurrido fuera lo primero que quería hacer, y que tuviera necesidad de ir a pedírselo además al panadero.</p>
+<p>Dejó la silla en el sitio en que estaba. Al levantarse vio que tenía los dos zapatos de frente al lado bajo de la cortina. Puso uno después del otro y se hizo a un lado para dejar pasar al hombre que esperaba. Le vio solamente que no traía agujetas. Se quedó con el papel abierto, todavía, hasta que dejó de oírlo atrás.</p>
+<p>Cuando Olga salió, miró el papel que traía en la mano. Lo hizo un cuadrito y se lo guardó. Buscó al panadero. Estaba juntando sus mandiles en un balde.</p>
+<p>—Mañana deme tres —dijo ella—. Hoy sí se me pasaron.</p>
+<p>Él apuntó tres rayas en el borde de una bolsa seca. Se la dio para que al día siguiente se acordara también él.</p>
+<p>Kik esperó detrás del salón, junto a Mara. Cada vez que volvía un trayecto, el cascabel golpeaba por debajo del suelo. Algunos vecinos llegaban sabiendo qué les faltaba. Otros se acercaban porque habían oído el sonido y se quedaban un rato sentados. Si se iban sin hablar, Julia les daba las buenas noches. Isauro había encajado la llave en la cerradura. Con la chapa afuera, podía dejar abierta la puerta mientras quisieran seguir entrando. El golpe final volvía por la ruta que cada quien elegía recorrer, aunque fueran sólo dos pasos hasta una silla.</p>
+<p>Después de Olga vino un hombre que se sentó y lloró. Beto estaba a cargo del tazón. Se levantó cuando lo vio sentarse. Iba a ofrecerle una hoja. Dio un paso y paró. Volvió a su mesa. Puso el cuaderno y el lápiz donde el hombre pudiera verlos, y se fue con Mara a ayudar a secar la entrada.</p>
+<section id="el-negocio-que-no-se-podía-cobrar" class="level2">
+<h2>El negocio que no se podía cobrar</h2>
+<p>Beto encontró la campanita en su bolsillo cuando todos estaban agotados. No recordaba haberla guardado. La sostuvo por la lengüeta, en silencio, mientras miraba a los vecinos salir detrás de la cortina.</p>
+<p>—Puedes tocarla —le dijo Nela.</p>
+<p>—Ya hay suficiente ruido.</p>
+<p>El panadero andaba buscando una caja de cartón para guardar las tazas prestadas. Beto le alcanzó la mesa, que había sobrevivido con una pata más corta que las demás. Ayudó a poner encima un montón de cucharas que no combinaban, tres platos y una olla cuya tapa pertenecía a otra olla.</p>
+<p>—Si quieres podemos hacer inventario —ofreció.</p>
+<p>—¿Para cobrarme lo que falta?</p>
+<p>Beto miró los objetos. Había un vaso astillado, una cuchara doblada y cuatro tazas que se habían pasado toda la noche en manos de personas asustadas.</p>
+<p>—Para que cada quien encuentre lo suyo —dijo.</p>
+<p>Nela, que venía con una llave inglesa en el bolsillo, se detuvo a su lado. Le dio un golpecito con el hombro.</p>
+<p>—Eso casi sonó a una idea buena.</p>
+<p>—Es excelente. Mañana cobro.</p>
+<p>Beto se quedó con la vista en la cuchara doblada. La puso sobre un plato, cerca del lado donde podían sacarla sin preguntarle.</p>
+<p>—O pasado —dijo.</p>
+<p>Mara trazó en el pizarrón una tabla con tres columnas: OBJETO, DÓNDE ESTABA y A QUIÉN PREGUNTAR. Kik añadió una cuarta, escrita con letra más pequeña: SI QUIERE QUE LO BUSQUEMOS.</p>
+<p>Los cuatro trabajaron hasta que se acabó la tiza. Ningún vecino tuvo que contar más de lo que quería. A veces alguien recordaba dónde había dejado un zapato; a veces sólo quería sentarse. Cuando a Beto se le ocurrió anunciar que la oficina cerraba a las seis, la señora Olga le puso una taza de chocolate en la mano y le dijo que las oficinas podían aprender a tener hambre.</p>
+<p>Fue la primera vez que la mesa estuvo llena y el cuaderno no registró una sola deuda. Mara encontró junto al respiradero el frijol de la prueba. Lo traía tan húmedo que se le pegó a la palma al querer prestárselo a Beto. Él le acercó el tazón. Mara dejó el frijol adentro y le mostró el renglón de la prueba donde había dibujado una silla.</p>
+<p>—Aquí te tengo que poner.</p>
+<p>Beto acercó el lápiz. Dibujó un doce del otro lado de la silla.</p>
+<p>—La niña me prestó el cartón —dijo. Le tendió a Mara el lápiz para que también se acordara de poner eso.</p>
+<p>La madre de Beto se asomó a la escuela justo cuando él escribió la última indicación. Traía un bote para el agua y otro para la arena. Esperaba intercambiar uno por una cubeta mayor. Beto le mostró el lugar donde habían quedado las cubetas. La grande se había abollado al pasar por la puerta baja, pero servía si la cargaban con el lado del golpe arriba. La madre le preguntó qué pensaba hacer con la mesa. Beto salió a verla. El panadero la había puesto de canto, con las patas dirigidas a la calle. De la más corta goteaba agua cada vez que alguien pasaba al lado. Beto trajo un trapo de los que había llevado Olga. Le mostró a su mamá dónde debía secarla primero, junto a la mancha de la casa para que no se levantara más madera. La madre se sentó bajo el techito de la escuela y lo dejó secar un rato. Quedó cera en el trapo, pegada a una astilla. Beto le pasó un dedo hasta tocar el hueco de la cerradura. Después se fue por atrás a limpiar la otra cara.</p>
+<p>Nela vio al salir que en el patio, protegida por un tablero, estaba la bicicleta de la tía. La habían dejado con una cobija sobre la rueda de atrás. Se quedó cerca para que su hermano la alcanzara a ver al llegar. Él apareció cargando dos botellas de agua con una sola mano. Había pasado antes por su casa para comprobar que el cuadro estuviera donde lo dejó. Era la única cosa a salvo del agua en todo el pasillo. Traía las suelas hundidas de barro y un hoyo en la manga, donde se había agarrado del tendedero para entrar. Al ver a Nela, puso las botellas en el suelo, juntó tres piedras y las dejó debajo del pedal, para que no se venciera la bici de la tía. Le enseñó a su hermana el pulgar. Se había quitado un poco de piel al enderezarlo.</p>
+<p>—Llegué tarde al tubo —dijo él.</p>
+<p>Nela le miró la mano. Tenía a dos dedos el pasador de uno de los frenos, que a su hermano le había quedado chueco en la vuelta panadera. Juntaron la bici a la pared. Nela le hizo soltar lo que llevaba para ver si cambiaba de sitio el manubrio. Lo apretaron a mano, hasta que ella pudo volver a sentirse los pies. Después su hermano se sentó en la primera grada de arriba. Nela se acomodó a su lado y se le enfrió una mano por sostener la botella. Él no la apuró para que se levantara. Le contó de una piedra grande que vio en la calle y que de lejos le había parecido la caja de herramientas. Nela levantó dos dedos para mostrarle tamaño y color. Se quedaron mirando la cancha, que todavía llevaba hacia el desagüe las cosas livianas.</p>
+<p>Kik encontró en el lavadero la ficha con la mordida. La llevó a la rejilla. La voz seguía allí. Sonaba más lejos.</p>
+<p>—¿Cuántas personas faltan?</p>
+<p>Kik se sentó en el borde de la pila. Desde allí veía a Rogelio recoger la cinta de la calle. Desde la escuela venía una luz cuadrada, con gente que pasaba delante de ella de vez en cuando.</p>
+<p>—Hay quienes van a venir mañana —dijo Kik—. Podemos dejar la silla.</p>
+<p>—¿Cuántas?</p>
+<p>Desde la escuela venían Julia y un muchacho con tenis de otro color en cada pie. El color distinto era el del lodo. Julia llevaba puesta una chamarra que le quedaba larga y el muchacho llevaba la que le había prestado ella doblada sobre el brazo. Se habían encontrado hacía un momento, cuando la fila de la iglesia por fin dejó de dar vueltas. Julia le dijo a Kik que traía el pan más tostado de toda la panadería. Su hijo buscó un extremo por donde abrirlo sin tirar el azúcar. Quiso ofrecérselo a Rogelio, y Rogelio rechazó la punta con un gesto de la muñeca, porque acababa de mudarse de sitio un callo al sacar las cintas del suelo. Julia le enseñó a los dos cómo le quitaba el azúcar antes de poner el pan en la mesa. Se acordó después de que ni en la escuela había dónde sentarse a partirlo. Lo hicieron de pie en la esquina del lavadero. El pedacito de pan duro quedó temblando cuando le tocó repartirlo a Julia, que todavía tenía las manos frías.</p>
+<p>Rogelio sacó del cinto la llave para la salida de la escuela. La sostuvo en el aire un rato. Quería ver si podía volver a cerrar la escotilla desde arriba en cuanto se fuera la gente de la calle. Julia le hizo una seña para que esperara. En la puerta de abajo quedaba Isauro, preguntándole a una vecina si le habían devuelto todo. La mujer le dijo que todavía no sabía y le dio las buenas noches. Dejó pasar a otro que llevaba de la mano a un muchacho mayor que Kik. Julia alargó un dedo hacia el borde de la puerta. En la primera crecida, le explicó a su hijo, había salido por debajo de la bisagra. Al ver la pared de afuera pensó que la escuela tenía pintado el mismo color en todas partes. Le había costado muchos viernes reconocer que sólo el pasillo de atrás era verde. El muchacho se volvió a ver el muro. Todavía le quedaba, a la altura de la espalda, una parte más oscura que parecía un color distinto.</p>
+<p>—Pues no veo el verde —dijo.</p>
+<p>—Era verde antes. Una vez lo dejamos encalado para la foto de grupo.</p>
+<p>Julia se quiso sentar en el escalón del lavadero para terminar el pan. Su hijo se levantó de donde iba a sentarse y le puso la chamarra debajo. Julia no quería que se le mojara por segunda vez. Al estirarse para levantarla, vio que se le había salido un brazo de la propia manga y tuvo que esperar a que se lo acomodara el muchacho. Entonces se sentó.</p>
+<p>—Bueno. La subimos cuando todos quieran subir —dijo Rogelio.</p>
+<p>Julia lo miró levantar la llave. Quedaban unas gotas apuntando hacia abajo en la punta del hierro. Le dieron ganas de preguntarle si sabía a quién le habían quitado antes esa llave para cerrar la salida. Se había pasado media noche recordando a los niños que no alcanzaba a ver cuando cruzaban. No quiso pedirle que se acordara en ese momento. Le preguntó, en cambio, si podían dejar una lámpara de este lado para quienes vinieran de vuelta al lavadero sin pasar antes por la escuela. Rogelio miró la distancia hasta el primer escalón. Había una repisa al otro lado de la puerta, donde parecía todavía firme el tornillo que sostenía una maceta. Se metió la llave a la bolsa y se fue a buscar una lámpara. Cuando volvió, traía una del municipio y un cable demasiado largo. Julia, desde el escalón, le señaló por dónde lo podía guiar para que no se tropezara nadie. Luego se acomodó la chamarra en las rodillas. El muchacho partió el último pedazo de pan en dos y le devolvió el que parecía más tostado.</p>
+<p>La voz venía del lado donde la lámpara todavía no alumbraba. Del otro lado del escalón se veía el hueco que habían dejado las personas al salir. Kik lo miró un rato. Había espacio suficiente junto al umbral para que alguien cambiara de idea sin que lo notaran desde la calle.</p>
+<p>Kik tomó la ficha. La pudo haber partido con los dedos. Pensó en Julia con los zapatos mojados, saliendo cuarenta años antes por la puerta de la escuela. Pensó también en Olga mirando una bolsa de pan sin saber qué hacía en la esquina.</p>
+<p>—Cuando alguien quiera entrar, ¿puede sacar su propia ficha?</p>
+<p>La voz tardó un rato en contestar. Sonaron dos golpes. Kik creyó que estaba contando otra vez. Al final se abrió la puerta pequeña, lo justo para que entrara la luz de una lámpara. Detrás se veía un cajón. Estaba lleno de chapas lisas. Junto a él había un hueco para devolverlas. Kik reconoció la forma, porque la de Isauro había cabido en un hueco igual.</p>
+<p>—Que se vea desde afuera —dijo Kik.</p>
+<p>El cajón se arrastró sobre el piso hasta el umbral. Quedó junto a la llave de Isauro. La voz se retiró al fondo, donde no podía verse desde la calle.</p>
+<p>—¿Y si tardan? —preguntó.</p>
+<p>Kik se acordó del minuto que había pasado sentado sobre las manos.</p>
+<p>—Les dejamos la silla.</p>
+<p>Al salir de la escuela, Nela le dio una bolsa. Dentro estaba su zapato, lleno de tierra negra. Lo había sacado Rogelio de una red que habían puesto sobre la boca del desagüe. Ella había encontrado su caja en el peldaño y la traía debajo del brazo. En el hueco donde guardaba el martillo había ahora una pelotita de lodo.</p>
+<p>—Me deben uno —dijo Nela.</p>
+<p>Beto levantó un dedo.</p>
+<p>—No se te ocurra pagarme en frijoles.</p>
+<p>Beto bajó el dedo. Se fueron los tres con Mara por la calle alta, que ya olía a piso recién barrido.</p>
+</section>
+</section><div class="chapter-end">⁂</div></article><article id="cap-13" data-chapter="13" aria-label="13. Pan para cuatro"><section id="id_13-pan-para-cuatro" class="level1">
+<h1>13. Pan para cuatro</h1>
+<p>Una semana después, Isauro se levantó antes que Kik y puso agua a hervir. Caminó solo por el pasillo. Al llegar a la raya de luz se detuvo. Miró los trapos, que seguían puestos en fila. Recogió el primero. Después el segundo. Llegó a la cocina con los cuatro doblados sobre el brazo y los dejó al lado de la taza de las tres orejas.</p>
+<p>Eva lo llamó a las ocho. Tenía la voz de los domingos, un poco ronca, porque acababa de levantarse. Isauro le dijo que había visto la casa de antes.</p>
+<p>—¿La del patio? —preguntó ella.</p>
+<p>—Ajá. Se me había olvidado que el limonero estaba torcido de tan chico.</p>
+<p>Ella guardó silencio.</p>
+<p>—A mí se me había olvidado que el listón era amarillo —dijo al fin.</p>
+<p>Isauro miró el listón, tendido sobre la mesa para que se secara.</p>
+<p>—¿Te lo guardo?</p>
+<p>—Sí. Cuando vaya, me lo das.</p>
+<p>Colgaron. El agua ya estaba fría. Isauro la volvió a poner y sacó otra taza.</p>
+<p>En la casa de al lado, Abel puso a escurrir dos tazas antes de sacar el cajón de las cucharas. Había dejado una libreta dentro para sostener el tornillo de atrás. El borde de la libreta se le había mojado durante la tormenta y se secó torcido. Sacó la libreta, alzó un poquito el cajón y lo apoyó sobre el muslo. Teresa se asomó a ver qué hacía. Tenía la camisa que él usaba para ir al trabajo en el respaldo de la silla. Al coserle un bolsillo, lo había dejado apenas más ancho y Abel llevaba rato pasando el dedo por la punta de la costura.</p>
+<p>—A ver esa mano —dijo ella.</p>
+<p>Le extendió el nudillo de la herida. Ya lo tenía cerrado y podía moverlo igual que el otro. Abel siguió sosteniendo el cajón con el muslo. Teresa metió un dedo por la rendija para empujar una guía que se había doblado. Cuando Abel probó, casi se lo apretó.</p>
+<p>—Todavía estoy ahí, señor.</p>
+<p>Abel miró el sitio donde Teresa iba a sacar la punta del dedo. Esperó a que le diera un golpecito desde arriba. Entonces llevó el cajón a su sitio entero y lo volvió a abrir, sólo para volver a cerrarlo. Kik, que había puesto cuatro tazas sobre la mesa aunque eran tres, oyó el ruido corto de la madera al llegar. Puso la taza que sobraba en el cajón. Al irlo a cerrar ya no pudo. Su padre la recogió de adentro y le encontró lugar sobre el plato de Teresa.</p>
+<p>—Por si alguien se queda a desayunar.</p>
+<p>—¿Quién? —preguntó Kik.</p>
+<p>—Primero ve si se acabó el pan.</p>
+<p>Había más del que habían comprado la semana anterior. En el fondo de la bolsa tenía la marca de una punta tostada que Olga había dejado en la panadería para que se la guardaran a Teresa. Olga había calculado un precio por el borde del mantel. Al llevárselo de vuelta, lo había recortado con la forma que necesitaba y podía sentarse a repasarlo sin sacar la estufa de su sitio. La señora había decidido pagarle todo a Teresa y añadirle un pedacito de pan para que le dijera a su hijo que no volviera a probar la resistencia de los gatos con un encargo ajeno. Teresa se lo dijo tal cual. Kik quiso que le explicara cómo se iba a enterar el gato. Su madre partió la punta y le dejó una mitad a Abel.</p>
+<p>Antes de que salieran, Kik se puso el zapato que le había devuelto Nela. El izquierdo iba a tener todavía otro color cuando el derecho se acabara de secar. Abel le preguntó si quería que le pusiera grasa para emparejarlos. Kik dio dos pasos sobre la losa y vio que uno se cansaba más que el otro. Quizá así se le vería mejor al tirar. Al agacharse para amarrarse los zapatos, oyó que dejaban una de las tazas extra que habían puesto en la mañana cerca de su plato. Se levantó con los dos nudos hechos y vio que tenía un pedazo de pan adentro. Cerró la puerta detrás de él y volvió a abrirla para recoger la bolsa. Esta vez la puso bajo el brazo desde que salió.</p>
+<p>A las nueve, Teresa llevó a Kik hasta el lavadero con una bolsa de pan. Habían lavado el lodo y repuesto dos losas. En la cancha, que ahora tenía un surco en medio, Rogelio y los niños de la escuela habían empezado a sacar piedras para sembrar de nuevo. Nela traía un desarmador que le quedaba grande. En el mango, Rogelio había escrito su nombre con marcador. Mara llevaba una cuerda para medir el campo y una pelota pequeña, por si terminaban antes.</p>
+<p>Beto había vuelto a instalar la mesa en la entrada. Esta vez el tazón estaba vacío. En el cartel decía SE ACEPTAN COLABORACIONES. Debajo, en la letra de Nela, decía LA MESA LA CARGA BETO.</p>
+<p>—Me la podían haber escrito más abajo —dijo él—. Donde no se leyera.</p>
+<p>Nela le puso una piedra a la pata floja. Beto miró el renglón limpio que quedaba entre los dos letreros. Pensó escribir PRESIDENTE con la letra larga que había usado el sábado. Dejó el lugar como estaba para que a los que todavía no llegaban se les ocurriera qué poner ahí. Por un momento los dos se quedaron mirando la raya que había dejado el cuerno de El.</p>
+<p>El hermano de Nela alcanzó a llegar antes de que levantaran la mesa. Con la bici ya puesta sobre las ruedas, traía barro viejo en una parte alta del pedal. Nela levantó dos dedos en cuanto lo vio. Él frenó a un paso de donde ella había puesto la piedra y dejó el pie en el suelo. En la última semana enderezaron la horquilla, encontraron la arandela en la caja de cerillos y dejaron una cubierta torcida para poder saber por cuál lado metían el eje. Él le ofreció a Nela que hiciera la primera vuelta seria. La bici había rodado un poco cuando pusieron el freno, lo suficiente para ver que la rueda le daba por un lado a la zapata. El hermano le prestó su llave antes de que ella se la pidiera.</p>
+<p>—Si llegas a la tía por la calle de arriba nos da tiempo de salir por abajo —dijo él.</p>
+<p>Nela le pidió que empezaran dando una vuelta sin pan. Había que probar si el guardafango sonaba en cada bache o sólo con carga. El hermano se guardó en la bolsa la cuerda que usaba para remolcar el cajón del pan. Puso el pie del otro lado del pedal y empujó desde abajo, a la misma altura que Nela. Los dos corrieron un tramo hasta llegar al punto donde el asfalto bajaba. Se dieron vuelta porque de veras querían saber por qué sonaba la bici allí. Después Nela levantó los dos pies. Su hermano le dejó la mano puesta en el guardafango hasta que ella encontró el asiento. Detrás de ellos, Beto dijo que le encantaría hacer un inventario a palabras de a pie de lo que le acababan de dejar. Era el único turno en que alguien tenía que cargar la mesa y no había venido nadie a ayudársela. Se levantó a ver si el otro lado pesaba menos.</p>
+<p>Mara ya llevaba la cuerda de medir la cancha. Tomás le pidió que le mostrara dónde había quedado la buena orilla para empezar. Ella se la enseñó con un extremo amarrado a media pieza de ladrillo. Había alguien que esperaba a jugar del otro lado, dijo ella. Tomás se abrochó su propio zapato antes de moverse. Luz le pidió prestada la pelota para ir a ver dónde la dejaba si había que ir a desayunar otra vez. A Kik le alegró que dijera «otra vez». Le hizo sitio a Beto para mover la mesa entre los dos hasta el borde del lavadero. Antes de bajarla, Beto miró la raya del suelo y levantó un poco más su lado para dejarla por fuera.</p>
+<p>La entrada al Resguardo tenía una lámpara, un cajón y una silla que daba hacia la calle. Quedaba sitio para pasar junto a ella. Isauro se había encargado de eso. Había dibujado una raya en el suelo y prohibido poner cosas encima, aunque a Beto le parecía el sitio más lógico para una mesa.</p>
+<p>Luz se agachó donde había estado antes el poste de la portería. De ahí habían salido dos piedras grandes que la gente del municipio decidió dejar cerca de la barda. Llegó Mara con una lata de gis, sacó un pedazo entero y dibujó una raya corta antes de preguntarle a Luz si veía la posición desde el lado bueno. Luz se puso de pie. Le dijo que desde su lado el poste habría quedado en medio del surco. Mara dijo que según sus medidas les sobraba una cuarta por lado. Luz volvió al lugar que recordaba, pateó una pelota pequeña y la vio caer en un pedazo de cancha donde ya no se le oía botar. Mara trazó un arco con el gis donde iba a caber el otro poste. Terminó en un escalón de lodo.</p>
+<p>—Quiero ver qué sale si el partido se juega atravesado —dijo Luz.</p>
+<p>Mara se quedó con el gis entre dos dedos. Tenía muy claro qué parte de la cancha era de cada equipo y dónde les convenía a los que quisieran ver. Atravesado tendrían que pasar junto a las gradas cada vez que alguien tirara muy duro. Luz puso las manos en la cintura. Desde donde estaba, uno de los arcos quedaba encima de su hombro. El otro no se veía todavía. Mara le preguntó si les daba tiempo de mover las dos piedras. Luz se limpió un lado del zapato con el otro. Si el partido podía durar veinte minutos, quizá alcanzaban a dejar la cancha como estaba después, para llevarse las piedras sin que Rogelio tuviera que pedir una carretilla.</p>
+<p>—¿Y si damos la vuelta con la pelota del lado donde no estaba el surco? —dijo Mara.</p>
+<p>Las dos se fueron corriendo hasta donde terminaba el tramo más seco. Se pusieron frente a frente. Mara había olvidado el extremo de la cuerda donde la dejaron sujetada. El gis le estorbaba en la boca y se lo puso en un bolsillo mientras iba a probar un tiro. Luz la esperó doblada de la cintura, con las rodillas sueltas. En cuanto vio dónde iba la pelota, se movió para el otro lado. La alcanzó con la punta del tenis. Se quedó de pie, mirándola bajar despacio por la tierra hasta que tocó una piedra. Mara se acercó. Decidieron usar las cosas que de todos modos estaban ahí. De un lado pusieron un costal vacío y del otro un bote limpio. A cada quien le tocó defender una parte de la cancha distinta de la que habían dibujado de mañana.</p>
+<p>Al regresar por la cuerda, Mara pasó donde Kik quería sentarse. Él recogió la pelota creyendo que ella venía por él. Mara se la pidió para probar un tiro con Luz. Kik sostuvo el balón otro segundo. Miró a Luz y le dio la pelota a Mara por donde todavía tenía polvo de gis.</p>
+<p>—¿Luego me hablan?</p>
+<p>—Si todavía hay cancha —dijo Mara. Le pidió que les echara una mano para enderezar el bote. Kik se arrodilló para que quedaran a la misma altura. Le midió el fondo a ojo y puso tres piedras donde la pelota lo podía tumbar. La cuarta se la tendió a Mara. Ella la puso junto al costal. Luz se había ido corriendo a buscar a Tomás. Desde la barda les decía que si la portería seguía estando allí al final del partido, era porque no habían tirado bastante fuerte. Mara le dio la espalda a la pelota para recuperar el gis cuando lo sintió partirse bajo su mano. Volvió con dos pedazos y le dejó uno a Kik en la mesa.</p>
+<p>Cuando se fueron a la cancha, Kik sacó cuatro panes de la bolsa y se sentó debajo de la mesa. Puso uno junto a la pata floja.</p>
+<p>—Creí que era para tus amigos —dijo El.</p>
+<p>—Hay más en la bolsa.</p>
+<p>De la sombra salieron dos ojos. Luego se abrieron otros dos. Los últimos tardaron porque a esa hora El estaba acostumbrado a dormir.</p>
+<p>—En la escuela estuvo bonito —dijo Kik.</p>
+<p>—Había una silla que cojeaba.</p>
+<p>—Ya sé. Le puse un pedazo del cartel de Beto.</p>
+<p>El sacó una mano y recogió el pan. Dio un mordisco. Una miga cayó donde daba el sol. Las hormigas tardaron poco en encontrarla.</p>
+<p>—Si me dan ganas de abrir una puerta cuando alguien me pide que espere —dijo Kik—, ¿puedo venir a sentarme?</p>
+<p>—Puedes venir si te dan ganas de abrirla. Puedes venir si tienes pan. Y puedes venir si no traes nada.</p>
+<p>Kik se acomodó en el suelo. En la cancha alguien había empezado a discutir si el surco era la mitad del campo o una portería nueva. Antes de irse, Kik se limpió las manos sobre el pantalón y vio que había quedado otra miga junto a la primera.</p>
+<p>La primera hormiga pasó de largo. La segunda también. La miga que quedaba tenía una forma extraña. Kik se agachó. Parecía un pedazo de papel, tan pequeño como la uña del meñique. Tenía dibujada una silla de espaldas a una puerta. Cuando Kik le dio vuelta, la silla giró hacia él.</p>
+<p>—¿La pusiste tú? —preguntó.</p>
+<p>El miró el papel con los ocho ojos.</p>
+<p>—No —dijo. Y le dejó sitio para que lo guardara.</p>
+<p>Desde la cancha, Mara gritó que faltaba uno. Kik se metió el papel en el bolsillo, salió de debajo de la mesa y echó a correr.</p>
+</section><div class="chapter-end">⁂</div></article><div class="bottom"><button id="prev">Anterior</button><span id="position"></span><button id="next">Siguiente</button></div></main></div>
+<script>
+(function(){'use strict';document.body.classList.add('js');
+const chapters=[...document.querySelectorAll('article[data-chapter]')], links=[...document.querySelectorAll('nav a')], title=document.querySelector('.titlepage'), index=document.getElementById('index'), toggle=document.getElementById('toggle-index'), theme=document.getElementById('theme');
+const KEY='kik-libro-i-reader-v1';let settings={chapter:1,offset:0,size:18,theme:'light'};try{const s=localStorage.getItem(KEY);if(s)settings={...settings,...JSON.parse(s)}}catch(e){}
+let current=1, pending=false, allowSave=false;
+function save(){try{localStorage.setItem(KEY,JSON.stringify({...settings,chapter:current,offset:window.scrollY}))}catch(e){}}
+function style(){document.documentElement.style.setProperty('--text-size',Math.max(14,Math.min(28,Number(settings.size)||18))+'px');document.body.classList.toggle('dark',settings.theme==='dark');document.body.classList.toggle('sepia',settings.theme==='sepia');theme.value=settings.theme}
+function show(n,y=0,updateHash=true){allowSave=false;current=Math.max(1,Math.min(chapters.length,Number(n)||1));chapters.forEach((ch,i)=>ch.classList.toggle('current',i===current-1));links.forEach((a,i)=>{a.classList.toggle('active',i===current-1);if(i===current-1)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});title.classList.toggle('first',current===1);document.getElementById('prev').disabled=current===1;document.getElementById('next').disabled=current===chapters.length;document.getElementById('position').textContent=current+' de '+chapters.length;index.classList.remove('open');toggle.setAttribute('aria-expanded','false');if(updateHash)history.replaceState(null,'','#cap-'+current);requestAnimationFrame(()=>{window.scrollTo(0,y);allowSave=true;progress();save()})}
+function progress(){const total=Math.max(1,document.documentElement.scrollHeight-innerHeight);document.getElementById('progress-bar').style.width=((current-1+Math.max(0,Math.min(1,scrollY/total)))/chapters.length*100)+'%'}
+style();const fromHash=location.hash.match(/^#cap-(\d+)$/);show(fromHash?Number(fromHash[1]):settings.chapter,!fromHash||Number(fromHash[1])===settings.chapter?Number(settings.offset)||0:0);
+links.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();show(+a.dataset.chapter)}));document.querySelector('.brand').addEventListener('click',e=>{e.preventDefault();show(1)});document.getElementById('next').addEventListener('click',()=>show(current+1));document.getElementById('prev').addEventListener('click',()=>show(current-1));toggle.addEventListener('click',()=>{const visible=index.classList.toggle('open');toggle.setAttribute('aria-expanded',String(visible))});theme.addEventListener('change',()=>{settings.theme=theme.value;style();save()});document.getElementById('increase').addEventListener('click',()=>{settings.size=Math.min(28,Number(settings.size)+1);style();save()});document.getElementById('decrease').addEventListener('click',()=>{settings.size=Math.max(14,Number(settings.size)-1);style();save()});addEventListener('scroll',()=>{progress();if(!pending&&allowSave){pending=true;requestAnimationFrame(()=>{pending=false;save()})}},{passive:true});addEventListener('hashchange',()=>{const m=location.hash.match(/^#cap-(\d+)$/);if(m)show(+m[1],0,false)});addEventListener('pagehide',()=>{if(allowSave)save()});
+})();
+</script></body></html>
